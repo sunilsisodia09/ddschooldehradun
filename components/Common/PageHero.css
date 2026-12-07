@@ -1,0 +1,289 @@
+
+/* ==========================================
+   PAGE HERO - HALF HEIGHT
+   Responsive Desktop, Tablet & Mobile
+========================================== */
+
+.page-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 270px;
+  padding: 35px 0;
+  overflow: hidden;
+
+  background-color: #102b4e;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 35, 65, 0.93) 0%,
+      rgba(16, 43, 78, 0.82) 55%,
+      rgba(16, 43, 78, 0.68) 100%
+    ),
+    var(--page-hero-image, url("/images/page-hero-bg.jpg"));
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Dark image overlay */
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(8, 30, 56, 0.12);
+  pointer-events: none;
+}
+
+/* Decorative circles */
+.page-hero-circle {
+  position: absolute;
+  z-index: 0;
+  border: 1px solid rgba(214, 169, 69, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.page-hero-circle-one {
+  width: 420px;
+  height: 420px;
+  top: -100px;
+  right: 10px;
+}
+
+.page-hero-circle-two {
+  width: 250px;
+  height: 250px;
+  top: -5px;
+  right: 70px;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Hero Container */
+.page-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+
+.page-hero-content {
+  max-width: 950px;
+}
+
+/* Eyebrow */
+.page-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #d6a945;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.page-hero-eyebrow span {
+  display: block;
+  width: 35px;
+  height: 3px;
+  flex-shrink: 0;
+  background: #d6a945;
+}
+
+/* Main Heading */
+.page-hero h1 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4.5vw, 56px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+/* Subtitle */
+.page-hero-subtitle {
+  max-width: 880px;
+  margin: 0 0 14px;
+  color: #f0f3f8;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Breadcrumb */
+.page-hero-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.page-hero-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.page-hero-breadcrumb a:hover {
+  color: #d6a945;
+}
+
+.breadcrumb-divider {
+  color: #d6a945;
+  font-size: 19px;
+}
+
+.breadcrumb-current {
+  color: #d6a945;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .page-hero {
+    min-height: 230px;
+    padding: 35px 0;
+    background-position: center;
+  }
+
+  .page-hero-container {
+    padding: 0 22px;
+  }
+
+  .page-hero-eyebrow {
+    margin-bottom: 13px;
+    font-size: 12px;
+  }
+
+  .page-hero h1 {
+    font-size: 40px;
+  }
+
+  .page-hero-subtitle {
+    max-width: 650px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .page-hero-circle-one {
+    width: 280px;
+    height: 280px;
+    top: -65px;
+    right: -90px;
+  }
+
+  .page-hero-circle-two {
+    width: 180px;
+    height: 180px;
+    top: -5px;
+    right: -35px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+  .page-hero {
+    min-height: 205px;
+    padding: 30px 0;
+    background-position: center;
+  }
+
+  .page-hero-container {
+    padding: 0 18px;
+  }
+
+  .page-hero-content {
+    width: 100%;
+  }
+
+  .page-hero-eyebrow {
+    gap: 9px;
+    margin-bottom: 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .page-hero-eyebrow span {
+    width: 23px;
+    height: 2px;
+  }
+
+  .page-hero h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .page-hero-subtitle {
+    margin-bottom: 13px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .page-hero-breadcrumb {
+    gap: 9px;
+    font-size: 11px;
+  }
+
+  .breadcrumb-divider {
+    font-size: 16px;
+  }
+
+  .page-hero-circle-one {
+    width: 190px;
+    height: 190px;
+    top: -35px;
+    right: -95px;
+  }
+
+  .page-hero-circle-two {
+    width: 120px;
+    height: 120px;
+    top: 0;
+    right: -55px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+  .page-hero {
+    min-height: 190px;
+    padding: 25px 0;
+  }
+
+  .page-hero h1 {
+    font-size: 28px;
+  }
+
+  .page-hero-subtitle {
+    font-size: 12px;
+  }
+
+  .page-hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .page-hero-breadcrumb a {
+    transition: none;
+  }
+}

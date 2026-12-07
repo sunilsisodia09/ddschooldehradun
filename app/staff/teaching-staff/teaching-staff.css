@@ -1,0 +1,258 @@
+
+.teaching-staff-section {
+  padding: 80px 0;
+  background: #f7f8fb;
+}
+
+.teaching-staff-intro {
+  max-width: 850px;
+  text-align: center;
+  margin: 0 auto 55px;
+}
+
+.teaching-label {
+  display: inline-block;
+  color: #c49a35;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.teaching-staff-intro h2,
+.teaching-staff-heading h2 {
+  color: #102b4e;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.teaching-staff-intro p,
+.teaching-staff-heading p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.teaching-staff-highlight {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 35px;
+  align-items: center;
+  padding: 45px;
+  background: #102b4e;
+  border-radius: 18px;
+  margin-bottom: 75px;
+}
+
+.teaching-staff-highlight h2 {
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.teaching-staff-highlight > div:first-child p {
+  color: #d5dfeb;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.teaching-staff-highlight-icon {
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+}
+
+.teaching-staff-highlight-icon > span {
+  display: block;
+  font-size: 70px;
+  margin-bottom: 12px;
+}
+
+.teaching-staff-highlight-icon h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.teaching-staff-highlight-icon p {
+  color: #e6bd5c;
+  font-size: 14px;
+}
+
+.teaching-staff-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.teaching-staff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.teacher-card {
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 15px;
+  border: 1px solid #e8edf3;
+  box-shadow: 0 8px 28px rgba(16, 43, 78, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.teacher-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(16, 43, 78, 0.13);
+}
+
+.teacher-image {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+  background: #e9edf3;
+}
+
+.teacher-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.5s ease;
+}
+
+.teacher-card:hover .teacher-image img {
+  transform: scale(1.06);
+}
+
+.teacher-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #102b4e;
+  color: #e6bd5c;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.teacher-info {
+  padding: 25px;
+}
+
+.teacher-subject {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #fff6dc;
+  border-radius: 30px;
+  color: #987222;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.teacher-info h3 {
+  color: #102b4e;
+  font-size: 21px;
+  margin: 15px 0 5px;
+}
+
+.teacher-designation {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.teacher-qualification {
+  padding-top: 16px;
+  border-top: 1px solid #edf0f4;
+}
+
+.teacher-qualification span {
+  color: #bd9231;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.teacher-qualification p {
+  color: #475569;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.teaching-staff-bottom {
+  margin-top: 75px;
+  padding: 45px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 16px;
+}
+
+.teaching-staff-bottom > span {
+  font-size: 42px;
+}
+
+.teaching-staff-bottom h2 {
+  color: #102b4e;
+  font-size: clamp(25px, 3vw, 34px);
+  margin: 15px 0;
+}
+
+.teaching-staff-bottom p {
+  max-width: 700px;
+  margin: auto;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 950px) {
+  .teaching-staff-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .teaching-staff-highlight {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .teaching-staff-section {
+    padding: 55px 0;
+  }
+
+  .teaching-staff-highlight {
+    padding: 28px 22px;
+    margin-bottom: 55px;
+  }
+
+  .teaching-staff-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .teacher-image {
+    height: 280px;
+  }
+
+  .teacher-info {
+    padding: 22px;
+  }
+
+  .teaching-staff-bottom {
+    margin-top: 55px;
+    padding: 35px 20px;
+  }
+}

@@ -1,0 +1,140 @@
+
+.gallery-preview-section {
+  padding: 75px 0;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.gallery-marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+.gallery-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 20px;
+  animation: galleryAutoScroll 35s linear infinite;
+}
+
+.gallery-marquee:hover .gallery-marquee-track {
+  animation-play-state: paused;
+}
+
+.gallery-marquee-item {
+  position: relative;
+  display: block;
+  flex: 0 0 350px;
+  width: 350px;
+  height: 270px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #102b4e;
+  text-decoration: none;
+}
+
+.gallery-marquee-image {
+  position: absolute;
+  inset: 0;
+}
+
+.gallery-marquee-image img {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-marquee-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-marquee-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 22px;
+  background: linear-gradient(
+    to top,
+    rgba(8, 28, 52, 0.9),
+    transparent 75%
+  );
+}
+
+.gallery-marquee-overlay span {
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.gallery-preview-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+}
+
+.gallery-preview-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  color: #ffffff;
+  background: #102b4e;
+  border: 2px solid #102b4e;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.gallery-preview-btn:hover {
+  color: #102b4e;
+  background: #d6a945;
+  border-color: #d6a945;
+}
+
+@keyframes galleryAutoScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 10px));
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-preview-section {
+    padding: 55px 0;
+  }
+
+  .gallery-marquee {
+    margin-top: 28px;
+  }
+
+  .gallery-marquee-track {
+    gap: 14px;
+    animation-duration: 28s;
+  }
+
+  .gallery-marquee-item {
+    flex-basis: 280px;
+    width: 280px;
+    height: 220px;
+  }
+
+  .gallery-marquee-overlay {
+    padding: 16px;
+  }
+
+  .gallery-marquee-overlay span {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-marquee-track {
+    animation: none;
+  }
+}

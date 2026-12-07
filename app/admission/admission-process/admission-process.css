@@ -1,0 +1,332 @@
+
+.admission-process-section {
+  padding: 75px 0;
+  background: #f7f8fb;
+}
+
+.admission-process-section .container {
+  width: min(1160px, 92%);
+  margin: auto;
+}
+
+.admission-welcome,
+.admission-heading {
+  max-width: 800px;
+  text-align: center;
+  margin: 0 auto 45px;
+}
+
+.admission-label {
+  display: inline-block;
+  color: #b68a2d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.admission-welcome h2,
+.admission-heading h2 {
+  color: #102b4e;
+  font-size: clamp(28px, 4vw, 39px);
+  line-height: 1.25;
+  margin: 0 0 16px;
+  font-weight: 800;
+}
+
+.admission-welcome p,
+.admission-heading p {
+  color: #687487;
+  font-size: 16px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.admission-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  background: #102b4e;
+  border-radius: 18px;
+  padding: 30px;
+  margin: 60px 0 75px;
+  overflow: hidden;
+}
+
+.admission-banner-content {
+  padding: 20px;
+}
+
+.admission-banner-content h2 {
+  color: #fff;
+  font-size: clamp(27px, 3.5vw, 37px);
+  line-height: 1.3;
+  margin: 8px 0 17px;
+}
+
+.admission-banner-content p {
+  color: #dce4ef;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.admission-banner-image {
+  height: 330px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admission-banner-image img,
+.documents-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.admission-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: #d6a945;
+  color: #102b4e;
+  padding: 14px 23px;
+  border-radius: 6px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.admission-cta:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+.admission-cta span {
+  font-size: 20px;
+}
+
+.admission-heading {
+  margin-bottom: 38px;
+}
+
+.admission-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.admission-step-card {
+  background: #fff;
+  padding: 27px;
+  border-radius: 13px;
+  border: 1px solid #e8ebf0;
+  box-shadow: 0 7px 22px rgba(16, 43, 78, 0.05);
+  transition: 0.3s ease;
+}
+
+.admission-step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(16, 43, 78, 0.11);
+}
+
+.admission-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.admission-step-number {
+  color: #b68a2d;
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.admission-step-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: #f5f0e4;
+  border-radius: 12px;
+  font-size: 25px;
+}
+
+.admission-step-card h3 {
+  color: #102b4e;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.admission-step-card p {
+  color: #687487;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.admission-documents {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+  background: #fff;
+  padding: 35px;
+  border-radius: 17px;
+  margin-top: 75px;
+  box-shadow: 0 7px 25px rgba(16, 43, 78, 0.05);
+}
+
+.documents-content h2 {
+  color: #102b4e;
+  font-size: 32px;
+  margin: 0 0 15px;
+}
+
+.documents-content > p {
+  color: #687487;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.documents-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0 0;
+}
+
+.documents-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #35445a;
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.documents-content li span {
+  color: #b68a2d;
+  font-weight: 900;
+}
+
+.documents-image {
+  height: 390px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admission-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 25px;
+  margin-top: 30px;
+  background: #fff8e9;
+  border-left: 4px solid #d6a945;
+  border-radius: 8px;
+}
+
+.admission-note > span {
+  font-size: 25px;
+}
+
+.admission-note h3 {
+  color: #102b4e;
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.admission-note p {
+  color: #687487;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.admission-bottom {
+  text-align: center;
+  background: #102b4e;
+  border-radius: 16px;
+  padding: 45px 25px;
+  margin-top: 70px;
+}
+
+.admission-bottom h2 {
+  color: #fff;
+  font-size: clamp(26px, 4vw, 35px);
+  margin: 5px 0 12px;
+}
+
+.admission-bottom p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #dce4ef;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .admission-steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admission-banner,
+  .admission-documents {
+    grid-template-columns: 1fr;
+  }
+
+  .documents-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admission-process-section {
+    padding: 50px 0;
+  }
+
+  .admission-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .admission-banner {
+    padding: 16px;
+    margin: 40px 0 55px;
+  }
+
+  .admission-banner-content {
+    padding: 15px 8px;
+  }
+
+  .admission-banner-image {
+    height: 230px;
+  }
+
+  .admission-documents {
+    padding: 22px;
+    margin-top: 50px;
+  }
+
+  .documents-content h2 {
+    font-size: 27px;
+  }
+
+  .documents-image {
+    height: 230px;
+  }
+
+  .admission-bottom {
+    padding: 35px 20px;
+    margin-top: 50px;
+  }
+
+  .admission-note {
+    padding: 18px;
+  }
+}

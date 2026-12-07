@@ -1,0 +1,401 @@
+
+.computer-lab-section {
+  padding: 75px 0;
+  background: #ffffff;
+}
+
+.computer-lab-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+/* IMAGE */
+
+.computer-lab-image-wrapper {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.computer-lab-image {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  border: 3px solid #d6a945;
+  border-radius: 18px;
+  background: #e9edf2;
+}
+
+.computer-lab-image img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.computer-lab-image:hover img {
+  transform: scale(1.04);
+}
+
+.computer-lab-image-label {
+  position: absolute;
+  right: -15px;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  max-width: 310px;
+  padding: 17px 22px;
+  background: #102b4e;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(16, 43, 78, 0.18);
+}
+
+.computer-lab-label-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  color: #102b4e;
+  background: #d6a945;
+  border-radius: 50%;
+}
+
+.computer-lab-image-label strong,
+.computer-lab-image-label span {
+  display: block;
+}
+
+.computer-lab-image-label strong {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.computer-lab-image-label span {
+  margin-top: 4px;
+  color: #dce5ef;
+  font-size: 11px;
+}
+
+/* CONTENT */
+
+.computer-lab-content {
+  color: #102b4e;
+}
+
+.computer-lab-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 17px;
+  color: #a17a28;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.computer-lab-content h2 {
+  margin: 0 0 20px;
+  color: #102b4e;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+}
+
+.computer-lab-content h2 span {
+  display: block;
+  color: #b68a2d;
+}
+
+.computer-lab-content > p {
+  margin: 0 0 16px;
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* HIGHLIGHT */
+
+.computer-lab-highlight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 25px 0;
+  padding: 17px;
+  background: #f7f8fb;
+  border-left: 4px solid #d6a945;
+  border-radius: 8px;
+  color: #b68a2d;
+}
+
+.computer-lab-highlight strong,
+.computer-lab-highlight span {
+  display: block;
+}
+
+.computer-lab-highlight strong {
+  margin-bottom: 5px;
+  color: #102b4e;
+  font-size: 15px;
+}
+
+.computer-lab-highlight span {
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+
+.computer-lab-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  color: #ffffff;
+  background: #102b4e;
+  border: 1px solid #102b4e;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.computer-lab-contact-btn:hover {
+  color: #102b4e;
+  background: #d6a945;
+  border-color: #d6a945;
+}
+
+/* FEATURES SECTION */
+
+.computer-lab-features-section {
+  padding: 75px 0;
+  background: #f7f8fb;
+}
+
+.computer-lab-heading {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.computer-lab-heading > span {
+  color: #a17a28;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.computer-lab-heading h2 {
+  margin: 12px 0;
+  color: #102b4e;
+  font-size: clamp(27px, 3vw, 36px);
+}
+
+.computer-lab-heading p {
+  margin: 0;
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.computer-lab-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.computer-lab-feature-card {
+  padding: 27px;
+  background: #ffffff;
+  border: 1px solid #e5e8ec;
+  border-radius: 13px;
+  box-shadow: 0 5px 20px rgba(16, 43, 78, 0.05);
+  transition: all 0.3s ease;
+}
+
+.computer-lab-feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #d6a945;
+  box-shadow: 0 12px 25px rgba(16, 43, 78, 0.1);
+}
+
+.computer-lab-feature-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.computer-lab-feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  color: #102b4e;
+  background: #f5edda;
+  border-radius: 12px;
+}
+
+.computer-lab-feature-top > span {
+  color: #b68a2d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.computer-lab-feature-card h3 {
+  margin: 0 0 12px;
+  color: #102b4e;
+  font-size: 20px;
+}
+
+.computer-lab-feature-card p {
+  margin: 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.computer-lab-feature-line {
+  width: 42px;
+  height: 3px;
+  margin-top: 22px;
+  background: #d6a945;
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.computer-lab-feature-card:hover .computer-lab-feature-line {
+  width: 75px;
+}
+
+/* CTA */
+
+.computer-lab-cta {
+  padding: 55px 0;
+  background: #102b4e;
+}
+
+.computer-lab-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.computer-lab-cta-inner > div {
+  max-width: 700px;
+}
+
+.computer-lab-cta-inner > div > span {
+  color: #e3bd68;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.computer-lab-cta h2 {
+  margin: 10px 0;
+  color: #ffffff;
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.computer-lab-cta p {
+  margin: 0;
+  color: #dce5ef;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.computer-lab-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 14px 23px;
+  color: #102b4e;
+  background: #d6a945;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.computer-lab-cta-btn:hover {
+  color: #102b4e;
+  background: #ffffff;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .computer-lab-grid {
+    gap: 35px;
+  }
+
+  .computer-lab-image {
+    height: 380px;
+  }
+
+  .computer-lab-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .computer-lab-section,
+  .computer-lab-features-section {
+    padding: 50px 0;
+  }
+
+  .computer-lab-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .computer-lab-image {
+    height: 300px;
+  }
+
+  .computer-lab-image-label {
+    right: 8px;
+    padding: 12px 14px;
+  }
+
+  .computer-lab-content h2 {
+    font-size: 32px;
+  }
+
+  .computer-lab-content > p {
+    font-size: 14px;
+  }
+
+  .computer-lab-features-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .computer-lab-feature-card {
+    padding: 22px;
+  }
+
+  .computer-lab-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .computer-lab-cta-btn {
+    width: 100%;
+  }
+}

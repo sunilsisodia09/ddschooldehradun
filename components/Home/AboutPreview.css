@@ -1,0 +1,271 @@
+
+.social-section {
+  background: #ffffff;
+  padding: 75px 0 85px;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1050px;
+  margin: 45px auto 0;
+}
+
+.social-card {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e4e8ee;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(16, 43, 78, 0.09);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(16, 43, 78, 0.14);
+}
+
+.social-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 75px;
+  margin-bottom: 18px;
+}
+
+.social-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+}
+
+.facebook-brand {
+  color: #ffffff;
+  background: #1877f2;
+}
+
+.youtube-brand {
+  color: #ffffff;
+  background: #e62117;
+}
+
+.social-platform {
+  display: block;
+  margin-bottom: 4px;
+  color: #b68a2d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.social-card-heading h3 {
+  margin: 0 0 4px;
+  color: #102b4e;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.social-card-heading p {
+  margin: 0;
+  color: #697586;
+  font-size: 13px;
+}
+
+.social-embed {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  background: #f5f7fa;
+}
+
+.facebook-embed iframe {
+  display: block;
+  width: 100%;
+  height: 480px;
+  max-width: 100%;
+}
+
+.youtube-embed {
+  height: 420px;
+  background: #111827;
+}
+
+.youtube-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.social-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 30px;
+  text-align: center;
+  color: #1877f2;
+  background: #f1f6ff;
+}
+
+.social-placeholder h4 {
+  margin: 18px 0 8px;
+  color: #102b4e;
+  font-size: 21px;
+}
+
+.social-placeholder p {
+  max-width: 290px;
+  margin: 0;
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.youtube-placeholder {
+  color: #ffffff;
+  background:
+    linear-gradient(rgba(12, 30, 53, 0.84), rgba(12, 30, 53, 0.9)),
+    #102b4e;
+}
+
+.youtube-placeholder h4 {
+  color: #ffffff;
+}
+
+.youtube-placeholder p {
+  color: #dce5f1;
+}
+
+.youtube-play-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 95px;
+  height: 95px;
+  color: #ffffff;
+  background: #e62117;
+  border-radius: 50%;
+}
+
+.social-follow-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.facebook-button {
+  background: #1877f2;
+}
+
+.facebook-button:hover {
+  background: #0c5dcc;
+}
+
+.youtube-button {
+  background: #e62117;
+}
+
+.youtube-button:hover {
+  background: #bd1710;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .social-grid {
+    gap: 22px;
+  }
+
+  .social-card {
+    padding: 17px;
+  }
+
+  .social-embed {
+    height: 370px;
+  }
+
+  .facebook-embed iframe {
+    height: 430px;
+  }
+
+  .youtube-embed {
+    height: 370px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  .social-section {
+    padding: 55px 0;
+  }
+
+  .social-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 30px;
+  }
+
+  .social-card {
+    padding: 15px;
+  }
+
+  .social-card-heading h3 {
+    font-size: 21px;
+  }
+
+  .social-embed {
+    height: 350px;
+  }
+
+  .facebook-embed iframe {
+    height: 410px;
+  }
+
+  .youtube-embed {
+    height: 260px;
+  }
+
+  .social-placeholder {
+    padding: 20px;
+  }
+
+  .social-placeholder h4 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .social-embed {
+    height: 300px;
+  }
+
+  .facebook-embed iframe {
+    height: 380px;
+  }
+
+  .youtube-embed {
+    height: 220px;
+  }
+}

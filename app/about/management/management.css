@@ -1,0 +1,175 @@
+
+.management-section {
+  padding: 80px 0;
+  background: #f7f8fb;
+}
+
+.management-intro {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.management-label {
+  display: inline-block;
+  color: #c49a35;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.management-intro h2,
+.management-message h2 {
+  color: #102b4e;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.management-intro p,
+.management-message p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.management-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 65px;
+}
+
+.management-card {
+  background: #ffffff;
+  padding: 35px 28px;
+  border-radius: 14px;
+  border: 1px solid #e9edf3;
+  box-shadow: 0 8px 30px rgba(16, 43, 78, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.management-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(16, 43, 78, 0.12);
+}
+
+.management-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff6dc;
+  border-radius: 14px;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.management-card > span {
+  display: block;
+  color: #c49a35;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.management-card h3 {
+  color: #102b4e;
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.management-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.management-message {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 45px;
+  align-items: center;
+  background: #102b4e;
+  padding: 50px;
+  border-radius: 18px;
+  color: white;
+  overflow: hidden;
+}
+
+.management-message h2 {
+  color: white;
+}
+
+.management-message p {
+  color: #d5dfeb;
+  margin: 0;
+}
+
+.management-highlight {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.management-highlight div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.management-highlight strong {
+  color: #e6bd5c;
+  font-size: 25px;
+}
+
+.management-highlight span {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .management-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .management-message {
+    grid-template-columns: 1fr;
+    padding: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .management-section {
+    padding: 55px 0;
+  }
+
+  .management-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .management-card {
+    padding: 28px 23px;
+  }
+
+  .management-message {
+    padding: 28px 22px;
+    gap: 28px;
+  }
+
+  .management-highlight div {
+    padding: 15px;
+  }
+}

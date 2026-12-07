@@ -1,0 +1,285 @@
+
+.welcome-section {
+  padding: 75px 0;
+  background: #f4f5f7;
+  overflow: hidden;
+}
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* LEFT CONTENT */
+
+.welcome-content {
+  width: 100%;
+}
+
+.welcome-eyebrow {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #07843e;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.welcome-content h2 {
+  margin: 0 0 23px;
+  color: #102b4e;
+  font-size: clamp(30px, 3.2vw, 42px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.welcome-content h2 span {
+  color: #07843e;
+}
+
+.welcome-description {
+  margin: 0 0 16px;
+  color: #333d49;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.welcome-description-second {
+  margin-bottom: 27px;
+}
+
+/* HIGHLIGHTS */
+
+.welcome-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px 22px;
+  margin: 30px 0 35px;
+}
+
+.welcome-highlight {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.welcome-highlight-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  color: #07843e;
+  background: #e1f2e7;
+  border-radius: 10px;
+}
+
+.welcome-highlight strong {
+  color: #344253;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+/* BUTTON */
+
+.welcome-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 190px;
+  padding: 16px 25px;
+  color: #ffffff;
+  background: #07843e;
+  border: 2px solid #07843e;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.welcome-button:hover {
+  color: #07843e;
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+.welcome-button svg {
+  transition: transform 0.3s ease;
+}
+
+.welcome-button:hover svg {
+  transform: translateX(5px);
+}
+
+/* RIGHT IMAGE */
+
+.welcome-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  justify-self: end;
+}
+
+.welcome-image {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  border: 2px solid #07843e;
+  border-radius: 17px;
+  background: #e5e9e7;
+}
+
+.welcome-image img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.welcome-image:hover img {
+  transform: scale(1.04);
+}
+
+.welcome-image-caption {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 17px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-caption-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  color: #ffffff;
+  background: #07843e;
+  border-radius: 50%;
+}
+
+.welcome-image-caption strong {
+  display: block;
+  color: #102b4e;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.welcome-image-caption small {
+  display: block;
+  margin-top: 4px;
+  color: #687385;
+  font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .welcome-grid {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 35px;
+  }
+
+  .welcome-description {
+    font-size: 15px;
+  }
+
+  .welcome-highlight {
+    gap: 9px;
+  }
+
+  .welcome-highlight strong {
+    font-size: 13px;
+  }
+
+  .welcome-image {
+    height: 390px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .welcome-section {
+    padding: 55px 0;
+  }
+
+  .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .welcome-content h2 {
+    font-size: 30px;
+  }
+
+  .welcome-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .welcome-highlights {
+    gap: 20px 12px;
+    margin: 25px 0 30px;
+  }
+
+  .welcome-highlight {
+    align-items: flex-start;
+  }
+
+  .welcome-highlight-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .welcome-highlight strong {
+    font-size: 13px;
+  }
+
+  .welcome-image-wrapper {
+    max-width: 100%;
+  }
+
+  .welcome-image {
+    height: 350px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .welcome-content h2 {
+    font-size: 27px;
+  }
+
+  .welcome-highlights {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .welcome-image {
+    height: 290px;
+  }
+
+  .welcome-image-caption {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    padding: 11px;
+  }
+}
