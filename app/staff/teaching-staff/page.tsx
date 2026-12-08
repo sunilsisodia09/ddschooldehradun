@@ -5,11 +5,18 @@ import "./teaching-staff.css";
 const teachers = [
 
 {
-  name: "Purnima",
-  designation: " Teacher",
+  name: "Himani Kandari",
+  designation: " TGT",
   subject: "English",
-  qualification: "M.A. English, B.Ed.",
-  image: "/images/staff/Purnima.jpeg",
+  qualification: " Postgraduate (M.Com.), B.Ed.",
+  image: "/images/staff/hk.jpeg",
+},
+{
+  name: " Arti Thapa",
+  designation: " PRT",
+  subject: "Mother Teacher",
+  qualification: "Graduation + NTT",
+  image: "/images/staff/d.jpeg",
 },
 {
   name: "",
