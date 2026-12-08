@@ -6,7 +6,7 @@ export default function PrincipalMessagePage() {
   return (
     <>
       <PageHero
-        title="Principal's Message"
+        title="Chairman's Message"
         subtitle="A message from the Principal of DD School, inspiring every student to learn, grow and achieve."
       />
 
@@ -15,13 +15,13 @@ export default function PrincipalMessagePage() {
           <div className="principal-grid">
             <div className="principal-image">
               <img
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80"
+                src="/images/hero/chairmansira.png"
                 alt="Principal of DD School"
               />
             </div>
 
             <div className="prose-card">
-              <span className="eyebrow">MESSAGE FROM THE PRINCIPAL</span>
+              <span className="eyebrow">MESSAGE FROM THE Chairman</span>
 
               <h2>Welcome to DD School</h2>
 
@@ -59,8 +59,8 @@ export default function PrincipalMessagePage() {
               </p>
 
               <div className="principal-signature">
-                <h3>{school.principal}</h3>
-                <p>Principal, DD School</p>
+                <h3></h3>
+                <p>Chairman, DD School</p>
               </div>
             </div>
           </div>

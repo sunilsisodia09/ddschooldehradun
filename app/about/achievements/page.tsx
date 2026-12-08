@@ -120,7 +120,7 @@ export default function AchievementsPage() {
             <div className="achievement-gallery-grid">
               <div className="achievement-gallery-item">
                 <img
-                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80"
+                                   src="/images/gallery/sports.png"
                   alt="Students celebrating academic success"
                 />
                 <div>
@@ -131,7 +131,7 @@ export default function AchievementsPage() {
 
               <div className="achievement-gallery-item">
                 <img
-                  src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80"
+                  src="/images/gallery/sports.png"
                   alt="Students participating in sports"
                 />
                 <div>
@@ -142,7 +142,7 @@ export default function AchievementsPage() {
 
               <div className="achievement-gallery-item">
                 <img
-                  src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80"
+                                    src="/images/gallery/sports.png"
                   alt="Students participating in cultural activities"
                 />
                 <div>

@@ -76,7 +76,7 @@ export default function ClassesSection() {
           <div className="classes-image-column">
             <div className="classes-image-wrapper">
               <Image
-                src="/images/classes/learning-environment.jpg"
+                src="/images/gallery/class.jpeg"
                 alt="Students learning in a school classroom"
                 fill
                 priority

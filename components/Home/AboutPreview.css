@@ -1,271 +1,353 @@
 
 .social-section {
-  background: #ffffff;
-  padding: 75px 0 85px;
+  position: relative;
+  padding: 85px 0;
+  background: #f7f9fc;
+  overflow: hidden;
 }
 
 .social-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 35px;
-  max-width: 1050px;
-  margin: 45px auto 0;
+  gap: 25px;
+  margin-top: 40px;
 }
 
 .social-card {
   min-width: 0;
-  padding: 22px;
+  overflow: hidden;
   background: #ffffff;
-  border: 1px solid #e4e8ee;
+  border: 1px solid #e5eaf0;
   border-radius: 16px;
-  box-shadow: 0 8px 28px rgba(16, 43, 78, 0.09);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 30px rgba(16, 43, 78, 0.07);
 }
 
-.social-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 14px 35px rgba(16, 43, 78, 0.14);
-}
-
-.social-card-heading {
+.social-card-header {
+  min-height: 82px;
+  padding: 17px 20px;
   display: flex;
   align-items: center;
-  gap: 15px;
-  min-height: 75px;
-  margin-bottom: 18px;
+  gap: 13px;
+  border-bottom: 1px solid #edf0f4;
 }
 
-.social-brand-icon {
+.social-icon {
+  width: 45px;
+  height: 45px;
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: 12px;
   flex-shrink: 0;
-  width: 58px;
-  height: 58px;
-  border-radius: 15px;
 }
 
-.facebook-brand {
+.instagram-icon {
   color: #ffffff;
-  background: #1877f2;
+  background: linear-gradient(135deg, #8134af, #dd2a7b, #f58529);
 }
 
-.youtube-brand {
+.youtube-icon {
   color: #ffffff;
   background: #e62117;
 }
 
-.social-platform {
-  display: block;
-  margin-bottom: 4px;
-  color: #b68a2d;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
+.social-heading {
+  min-width: 0;
+  flex: 1;
 }
 
-.social-card-heading h3 {
+.social-heading h3 {
   margin: 0 0 4px;
   color: #102b4e;
-  font-size: 23px;
+  font-size: 17px;
   font-weight: 800;
 }
 
-.social-card-heading p {
+.social-heading p {
   margin: 0;
-  color: #697586;
-  font-size: 13px;
+  color: #778397;
+  font-size: 12px;
+  overflow-wrap: anywhere;
 }
 
-.social-embed {
-  width: 100%;
-  height: 420px;
+.social-follow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #102b4e;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.social-follow-link:hover {
+  color: #d6a945;
+}
+
+.instagram-feed-area {
+  height: 310px;
   overflow: hidden;
-  border: 1px solid #e8ebef;
-  border-radius: 12px;
-  background: #f5f7fa;
+  background: #f2f5f9;
 }
 
-.facebook-embed iframe {
-  display: block;
-  width: 100%;
-  height: 480px;
-  max-width: 100%;
-}
-
-.youtube-embed {
-  height: 420px;
-  background: #111827;
-}
-
-.youtube-embed iframe {
-  display: block;
+.instagram-feed-window {
   width: 100%;
   height: 100%;
-  border: 0;
+  overflow: hidden;
 }
 
-.social-placeholder {
+.instagram-feed-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  gap: 12px;
+  padding: 12px;
+}
+
+.instagram-feed-animated {
+  animation: instagramAutoScroll 35s linear infinite;
+}
+
+.instagram-feed-window:hover .instagram-feed-animated {
+  animation-play-state: paused;
+}
+
+.instagram-post {
+  position: relative;
+  display: block;
+  flex: 0 0 250px;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e3e8ef;
+}
+
+.instagram-post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.instagram-post:hover img {
+  transform: scale(1.06);
+}
+
+.instagram-post-overlay {
+  position: absolute;
+  inset: 0;
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 43, 78, 0.65);
+  color: #ffffff;
+  opacity: 0;
+  transition: 0.3s;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.instagram-post:hover .instagram-post-overlay {
+  opacity: 1;
+}
+
+.instagram-video-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: #ffffff;
+  filter: drop-shadow(0 2px 4px #000);
+}
+
+.instagram-placeholder,
+.social-embed {
+  height: 310px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.instagram-placeholder {
+  color: #9c2874;
+  background: linear-gradient(135deg, #fff5fb, #f7f3ff);
+}
+
+.instagram-placeholder h4,
+.youtube-placeholder h4 {
+  margin: 14px 0 7px;
+  color: #102b4e;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.instagram-placeholder p,
+.youtube-placeholder p {
+  max-width: 340px;
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.instagram-retry-button,
+.instagram-open-link {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 100%;
-  padding: 30px;
-  text-align: center;
-  color: #1877f2;
-  background: #f1f6ff;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 10px 19px;
+  border: 0;
+  border-radius: 30px;
+  background: #9c2874;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.social-placeholder h4 {
-  margin: 18px 0 8px;
+.instagram-open-link {
+  background: transparent;
   color: #102b4e;
-  font-size: 21px;
 }
 
-.social-placeholder p {
-  max-width: 290px;
-  margin: 0;
-  color: #667085;
-  font-size: 14px;
-  line-height: 1.7;
+.instagram-retry-button:hover {
+  background: #102b4e;
+  transform: translateY(-2px);
+}
+
+.instagram-open-link:hover {
+  color: #d6a945;
 }
 
 .youtube-placeholder {
-  color: #ffffff;
-  background:
-    linear-gradient(rgba(12, 30, 53, 0.84), rgba(12, 30, 53, 0.9)),
-    #102b4e;
+  background: linear-gradient(135deg, #fff5f4, #f8f9fc);
 }
 
-.youtube-placeholder h4 {
-  color: #ffffff;
-}
-
-.youtube-placeholder p {
-  color: #dce5f1;
-}
-
-.youtube-play-icon {
+.youtube-play-circle {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 95px;
-  height: 95px;
-  color: #ffffff;
-  background: #e62117;
-  border-radius: 50%;
-}
-
-.social-follow-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  width: 100%;
-  min-height: 48px;
-  margin-top: 18px;
-  padding: 12px 18px;
-  border-radius: 8px;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 700;
-  text-align: center;
-  text-decoration: none;
-  transition: background 0.3s ease;
-}
-
-.facebook-button {
-  background: #1877f2;
-}
-
-.facebook-button:hover {
-  background: #0c5dcc;
+  color: #e62117;
 }
 
 .youtube-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 12px 20px;
+  border-radius: 30px;
   background: #e62117;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.3s;
 }
 
 .youtube-button:hover {
-  background: #bd1710;
+  background: #102b4e;
+  transform: translateY(-2px);
 }
 
-/* TABLET */
-@media (max-width: 900px) {
+.youtube-coming-soon {
+  margin-top: 18px;
+  padding: 9px 18px;
+  border-radius: 30px;
+  background: #edf0f4;
+  color: #102b4e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.social-bottom-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 28px;
+  color: #68788d;
+  font-size: 13px;
+  text-align: center;
+}
+
+@keyframes instagramAutoScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 6px));
+  }
+}
+
+@media (max-width: 850px) {
   .social-grid {
-    gap: 22px;
+    grid-template-columns: 1fr;
   }
 
   .social-card {
-    padding: 17px;
-  }
-
-  .social-embed {
-    height: 370px;
-  }
-
-  .facebook-embed iframe {
-    height: 430px;
-  }
-
-  .youtube-embed {
-    height: 370px;
+    width: 100%;
   }
 }
 
-/* MOBILE */
-@media (max-width: 650px) {
+@media (max-width: 550px) {
   .social-section {
     padding: 55px 0;
   }
 
   .social-grid {
-    grid-template-columns: 1fr;
-    gap: 25px;
-    margin-top: 30px;
+    gap: 18px;
+    margin-top: 25px;
   }
 
-  .social-card {
-    padding: 15px;
+  .social-card-header {
+    padding: 14px;
+    gap: 10px;
   }
 
-  .social-card-heading h3 {
-    font-size: 21px;
+  .social-heading h3 {
+    font-size: 15px;
   }
 
+  .social-heading p {
+    font-size: 10px;
+  }
+
+  .social-follow-link {
+    font-size: 10px;
+  }
+
+  .instagram-feed-area,
+  .instagram-placeholder,
   .social-embed {
-    height: 350px;
-  }
-
-  .facebook-embed iframe {
-    height: 410px;
-  }
-
-  .youtube-embed {
     height: 260px;
   }
 
-  .social-placeholder {
-    padding: 20px;
+  .instagram-post {
+    flex-basis: 210px;
   }
 
-  .social-placeholder h4 {
-    font-size: 18px;
+  .social-bottom-note {
+    align-items: flex-start;
+    font-size: 11px;
   }
 }
 
-@media (max-width: 380px) {
-  .social-embed {
-    height: 300px;
-  }
-
-  .facebook-embed iframe {
-    height: 380px;
-  }
-
-  .youtube-embed {
-    height: 220px;
+@media (prefers-reduced-motion: reduce) {
+  .instagram-feed-animated {
+    animation: none;
   }
 }

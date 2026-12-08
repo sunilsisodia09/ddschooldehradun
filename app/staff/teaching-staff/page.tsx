@@ -3,54 +3,173 @@ import PageHero from "@/components/Common/PageHero";
 import "./teaching-staff.css";
 
 const teachers = [
-  {
-    name: "Teacher One",
-    designation: "Senior Teacher",
-    subject: "English",
-    qualification: "M.A. English, B.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=85",
-  },
-  {
-    name: "Teacher Two",
-    designation: "Senior Teacher",
-    subject: "Mathematics",
-    qualification: "M.Sc. Mathematics, B.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=85",
-  },
-  {
-    name: "Teacher Three",
-    designation: "Science Teacher",
-    subject: "Science",
-    qualification: "M.Sc. Science, B.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=85",
-  },
-  {
-    name: "Teacher Four",
-    designation: "Primary Teacher",
-    subject: "Hindi",
-    qualification: "M.A. Hindi, D.El.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=600&q=85",
-  },
-  {
-    name: "Teacher Five",
-    designation: "Computer Teacher",
-    subject: "Computer Science",
-    qualification: "MCA, B.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=600&q=85",
-  },
-  {
-    name: "Teacher Six",
-    designation: "Social Studies Teacher",
-    subject: "Social Science",
-    qualification: "M.A. History, B.Ed.",
-    image:
-      "https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=600&q=85",
-  },
+
+{
+  name: "Purnima",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/Purnima.jpeg",
+},
+{
+  name: "",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/a.jpeg",
+},
+{
+  name: "",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/as.jpeg",
+},
+{
+  name: "",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/b.jpeg",
+},
+{
+  name: "",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/c.jpeg",
+},
+{
+  name: "",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/cu.jpeg",
+},
+{
+  name: "",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/d.jpeg",
+},
+{
+  name: "",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/e.jpeg",
+},
+{
+  name: "Purnima",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/f.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/fg.jpeg",
+},
+{
+  name: "Purnima",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/g.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/h.jpeg",
+},
+{
+  name: "Purnima",
+  designation: " Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/hh.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/i.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/j.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/l.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/la.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/m.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/mb.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/mj.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/mn.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/po.jpeg",
+},
+{
+  name: "Purnima",
+  designation: "Senior Teacher",
+  subject: "English",
+  qualification: "M.A. English, B.Ed.",
+  image: "/images/staff/lk.jpeg",
+},
+
+
+
+
+ 
 ];
 
 export default function TeachingStaffPage() {

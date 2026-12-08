@@ -14,16 +14,16 @@ import SectionHeading from "@/components/Common/SectionHeading";
 import "./AchievementsSection.css";
 
 const achievements = [
-  {
-    number: "01",
-    icon: Trophy,
-    title: "Student Achievements",
-    description:
-      "Celebrating the hard work, dedication and accomplishments of our students in academics, sports and co-curricular activities.",
-    image: "/images/achievements/student-achievement.jpg",
-    imageAlt: "D.D. Public School student achievement",
-    category: "STUDENT SUCCESS",
-  },
+ {
+  number: "01",
+  icon: Trophy,
+  title: "Sports & Games",
+  description:
+    "Encouraging students to participate in sports and physical activities while developing teamwork, discipline, confidence and a healthy competitive spirit.",
+  image: "/images/gallery/sports.png",
+  imageAlt: "Students participating in sports and games at D.D. Public School",
+  category: "SPORTS & FITNESS",
+},
   {
     number: "02",
     icon: BookOpen,

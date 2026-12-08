@@ -1,142 +1,251 @@
 
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
 import {
-  Facebook,
+  Instagram,
   Youtube,
   ExternalLink,
   PlayCircle,
+  Camera,
+  RefreshCw,
 } from "lucide-react";
 
 import SectionHeading from "@/components/Common/SectionHeading";
 import "./AboutPreview.css";
 
-// Replace these with the school's official social media links.
-const FACEBOOK_PAGE_URL = "";
-const YOUTUBE_VIDEO_ID = "";
+const INSTAGRAM_URL =
+  "https://www.instagram.com/d.d.publicschool__dehradun/";
+
+const YOUTUBE_CHANNEL_URL = "";
+
+type InstagramPost = {
+  id: string;
+  caption: string;
+  mediaType: string;
+  image: string;
+  permalink: string;
+  timestamp: string;
+};
 
 export default function AboutPreview() {
-  const facebookEmbedUrl = FACEBOOK_PAGE_URL
-    ? `https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(
-        FACEBOOK_PAGE_URL
-      )}&tabs=timeline&width=500&height=480&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`
-    : "";
+  const [posts, setPosts] = useState<InstagramPost[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
 
-  const youtubeEmbedUrl = YOUTUBE_VIDEO_ID
-    ? `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}`
-    : "";
+  const loadInstagramPosts = useCallback(async () => {
+    try {
+      setLoading(true);
+      setError("");
+
+      const response = await fetch("/api/instagram", {
+        cache: "no-store",
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.error || "Instagram posts could not be loaded."
+        );
+      }
+
+      setPosts(
+        Array.isArray(result.posts) ? result.posts : []
+      );
+    } catch (err) {
+      console.error("Instagram feed error:", err);
+
+      setPosts([]);
+
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Unable to load Instagram posts."
+      );
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadInstagramPosts();
+  }, [loadInstagramPosts]);
 
   return (
-    <section className="section social-section">
+    <section className="social-section section">
       <div className="container">
         <SectionHeading
-          eyebrow="STAY CONNECTED WITH DDPS"
-          title="D.D. Public School @ Social"
-          text="Follow D.D. Public School, Dehradun on Facebook and YouTube to explore school activities, celebrations, achievements and memorable moments."
+          eyebrow="FOLLOW OUR JOURNEY"
+          title="School Moments & Memories"
+          description="Discover activities, achievements and memorable moments from D.D. Public School."
         />
 
         <div className="social-grid">
-          {/* FACEBOOK CARD */}
-          <article className="social-card">
-            <div className="social-card-heading">
-              <div className="social-brand-icon facebook-brand">
-                <Facebook size={30} fill="currentColor" />
+          {/* INSTAGRAM */}
+          <div className="social-card instagram-card">
+            <div className="social-card-header">
+              <div className="social-icon instagram-icon">
+                <Instagram size={25} />
               </div>
 
-              <div>
-                <span className="social-platform">CONNECT WITH US</span>
-                <h3>Facebook</h3>
-                <p>D.D. Public School, Dehradun</p>
+              <div className="social-heading">
+                <h3>Instagram</h3>
+                <p>@d.d.publicschool__dehradun</p>
               </div>
-            </div>
 
-            <div className="social-embed facebook-embed">
-              {facebookEmbedUrl ? (
-                <iframe
-                  src={facebookEmbedUrl}
-                  title="D.D. Public School Facebook page"
-                  width="500"
-                  height="480"
-                  style={{ border: "none", overflow: "hidden" }}
-                  scrolling="no"
-                  frameBorder="0"
-                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                  allowFullScreen
-                />
-              ) : (
-                <div className="social-placeholder">
-                  <Facebook size={48} />
-                  <h4>Follow us on Facebook</h4>
-                  <p>
-                    Add the official D.D. Public School Facebook page
-                    URL in the component to display its timeline here.
-                  </p>
-                </div>
-              )}
-            </div>
-
-            {FACEBOOK_PAGE_URL ? (
               <a
-                href={FACEBOOK_PAGE_URL}
+                href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="social-follow-button facebook-button"
+                className="social-follow-link"
               >
-                Follow on Facebook
-                <ExternalLink size={18} />
+                Follow <ExternalLink size={14} />
               </a>
-            ) : (
-              <span className="social-follow-button facebook-button">
-                Facebook Page Link Required
-              </span>
-            )}
-          </article>
-
-          {/* YOUTUBE CARD */}
-          <article className="social-card">
-            <div className="social-card-heading">
-              <div className="social-brand-icon youtube-brand">
-                <Youtube size={32} />
-              </div>
-
-              <div>
-                <span className="social-platform">WATCH OUR VIDEOS</span>
-                <h3>YouTube</h3>
-                <p>D.D. Public School, Dehradun</p>
-              </div>
             </div>
 
-            <div className="social-embed youtube-embed">
-              {youtubeEmbedUrl ? (
-                <iframe
-                  src={youtubeEmbedUrl}
-                  title="D.D. Public School YouTube video"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                />
-              ) : (
-                <div className="social-placeholder youtube-placeholder">
-                  <div className="youtube-play-icon">
-                    <PlayCircle size={58} />
+            <div className="instagram-feed-area">
+              {loading ? (
+                <div className="instagram-placeholder">
+                  <div className="instagram-loading-icon">
+                    <Instagram size={42} />
                   </div>
-                  <h4>Watch School Moments</h4>
+                  <h4>Loading Instagram Posts</h4>
+                  <p>Please wait while we load school memories.</p>
+                  <div className="instagram-loader" />
+                </div>
+              ) : posts.length > 0 ? (
+                <div className="instagram-feed-window">
+                  <div className="instagram-feed-track">
+                    {posts.map((post) => (
+                      <a
+                        key={post.id}
+                        href={post.permalink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="instagram-post"
+                        aria-label="View Instagram post"
+                      >
+                        <img
+                          src={post.image}
+                          alt={post.caption}
+                          loading="lazy"
+                        />
+
+                        {post.mediaType === "VIDEO" && (
+                          <PlayCircle
+                            className="instagram-video-icon"
+                            size={32}
+                          />
+                        )}
+
+                        <div className="instagram-post-overlay">
+                          <Instagram size={25} />
+                          <span>View Post</span>
+                        </div>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <div className="instagram-placeholder">
+                  <Instagram size={45} />
+
+                  <h4>
+                    {error
+                      ? "Instagram Feed Unavailable"
+                      : "Instagram Posts"}
+                  </h4>
+
                   <p>
-                    Add an official YouTube video ID to display a
-                    school video here.
+                    {error ||
+                      "Follow us to see school activities and memories."}
                   </p>
+
+                  <button
+                    type="button"
+                    className="instagram-retry-button"
+                    onClick={loadInstagramPosts}
+                    disabled={loading}
+                  >
+                    <RefreshCw size={16} />
+                    Try Again
+                  </button>
+
+                  <a
+                    href={INSTAGRAM_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="instagram-open-link"
+                  >
+                    Visit Instagram <ExternalLink size={15} />
+                  </a>
                 </div>
               )}
             </div>
+          </div>
 
-            <a
-              href="https://www.youtube.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="social-follow-button youtube-button"
-            >
-              Visit YouTube
-              <ExternalLink size={18} />
-            </a>
-          </article>
+          {/* YOUTUBE */}
+          <div className="social-card youtube-card">
+            <div className="social-card-header">
+              <div className="social-icon youtube-icon">
+                <Youtube size={25} />
+              </div>
+
+              <div className="social-heading">
+                <h3>YouTube</h3>
+                <p>School Videos & Activities</p>
+              </div>
+
+              {YOUTUBE_CHANNEL_URL && (
+                <a
+                  href={YOUTUBE_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-follow-link"
+                >
+                  Subscribe <ExternalLink size={14} />
+                </a>
+              )}
+            </div>
+
+            <div className="social-embed youtube-placeholder">
+              <div className="youtube-play-circle">
+                <PlayCircle size={58} />
+              </div>
+
+              <h4>Watch Our School Moments</h4>
+
+              <p>
+                Explore celebrations, student activities and
+                special events at our school.
+              </p>
+
+              {YOUTUBE_CHANNEL_URL ? (
+                <a
+                  href={YOUTUBE_CHANNEL_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="youtube-button"
+                >
+                  <Youtube size={17} />
+                  Visit YouTube Channel
+                </a>
+              ) : (
+                <span className="youtube-coming-soon">
+                  Videos Coming Soon
+                </span>
+              )}
+            </div>
+          </div>
+        </div>
+
+        <div className="social-bottom-note">
+          <Camera size={17} />
+          <span>
+            Follow our social media pages for the latest school
+            updates and activities.
+          </span>
         </div>
       </div>
     </section>

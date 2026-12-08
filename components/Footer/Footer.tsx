@@ -19,14 +19,11 @@ export default function Footer() {
         {/* SCHOOL BRAND */}
         <div className="footer-about">
           <Link href="/" className="footer-brand">
-            <span className="footer-brand-mark">
-              DD
-            </span>
-
-            <span className="footer-brand-text">
-              <strong>D.D. PUBLIC SCHOOL</strong>
-              <small>DEHRADUN</small>
-            </span>
+            <img
+              src="/images/logo/nam.webp"
+              alt="D.D. Public School Dehradun Logo"
+              className="footer-logo"
+            />
           </Link>
 
           <p className="footer-description">
@@ -65,7 +62,6 @@ export default function Footer() {
           <Link href="/staff">Our Staff</Link>
           <Link href="/facilities">Facilities</Link>
           <Link href="/news-events">News & Events</Link>
-        
         </div>
 
         {/* CONTACT DETAILS */}
@@ -73,7 +69,7 @@ export default function Footer() {
           <h3>Contact Us</h3>
 
           <a
-            href="https://www.google.com/maps?ll=28.767021,77.999577&z=15&t=m&hl=en-US&gl=US&mapclient=embed&q=D.D.+public+school"
+            href="https://www.google.com/maps/search/?api=1&query=D.D.+Public+School+Garhi+Cantt+Dehradun"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-contact-item"
@@ -81,21 +77,16 @@ export default function Footer() {
             <span className="footer-icon">
               <MapPin size={18} />
             </span>
-
             <span>
               Near Punjab & Sindh Bank, Garhi Cantt. Chowk,
               Dehradun, Uttarakhand.
             </span>
           </a>
 
-          <a
-            href="tel:01352559361"
-            className="footer-contact-item"
-          >
+          <a href="tel:01352559361" className="footer-contact-item">
             <span className="footer-icon">
               <Phone size={18} />
             </span>
-
             <span>0135-2559361</span>
           </a>
 
@@ -106,7 +97,6 @@ export default function Footer() {
             <span className="footer-icon">
               <Phone size={18} />
             </span>
-
             <span>+91 6399719881</span>
           </a>
 
@@ -117,12 +107,11 @@ export default function Footer() {
             <span className="footer-icon">
               <Mail size={18} />
             </span>
-
             <span>ddps.dun@gmail.com</span>
           </a>
 
           <a
-            href="https://www.google.com/maps?ll=28.767021,77.999577&z=15&t=m&hl=en-US&gl=US&mapclient=embed&q=D.D.+public+school"
+            href="https://www.google.com/maps/search/?api=1&query=D.D.+Public+School+Garhi+Cantt+Dehradun"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-directions"
@@ -131,13 +120,11 @@ export default function Footer() {
             <ArrowUpRight size={16} />
           </a>
         </div>
-
       </div>
 
       {/* BOTTOM FOOTER */}
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
-
           <p>
             © {new Date().getFullYear()} D.D. Public School.
             All Rights Reserved.
@@ -146,7 +133,6 @@ export default function Footer() {
           <p className="footer-bottom-text">
             Designed for Excellence in Education
           </p>
-
         </div>
       </div>
     </footer>

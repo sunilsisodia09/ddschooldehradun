@@ -22,7 +22,7 @@ const facilities = [
     description:
       "Well-organised classrooms designed to create an engaging and interactive learning environment.",
     image:
-      "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1000&q=85",
+   "/images/gallery/smart.jpeg",
     icon: Monitor,
   },
   {
@@ -31,7 +31,7 @@ const facilities = [
     description:
       "Students develop essential computer skills and learn to use modern technology responsibly.",
     image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
+       "/images/gallery/computrlab.jpeg",
     icon: Laptop,
   },
   {
@@ -40,7 +40,7 @@ const facilities = [
     description:
       "Practical activities help students understand scientific concepts through observation and experiments.",
     image:
-      "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=85",
+      "/images/gallery/lab.png",
     icon: FlaskConical,
   },
   {
@@ -49,7 +49,7 @@ const facilities = [
     description:
       "A reading environment that encourages curiosity, independent learning and the habit of reading.",
     image:
-      "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85",
+    "/images/gallery/lib.jpeg",
     icon: BookOpen,
   },
   {
@@ -58,7 +58,7 @@ const facilities = [
     description:
       "Sports and physical activities encourage teamwork, discipline, confidence and fitness.",
     image:
-      "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1000&q=85",
+  "/images/gallery/sports.png",
     icon: Trophy,
   },
   {
@@ -67,7 +67,7 @@ const facilities = [
     description:
       "School transport facilities help students travel to and from school conveniently.",
     image:
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1000&q=85",
+        "/images/gallery/bs.jpeg",
     icon: Bus,
   },
   {
@@ -76,7 +76,7 @@ const facilities = [
     description:
       "Creative activities provide opportunities for students to express themselves and explore their talents.",
     image:
-      "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=1000&q=85",
+     "/images/gallery/music.jpeg",
     icon: Music,
   },
   {
@@ -85,7 +85,7 @@ const facilities = [
     description:
       "Engaging classroom activities help students develop communication, creativity and problem-solving skills.",
     image:
-      "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85",
+   "/images/gallery/lib.jpeg",
     icon: GraduationCap,
   },
 ];
@@ -168,7 +168,7 @@ export default function FacilitiesPage() {
 
               <div className="highlight-image">
                 <img
-                  src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85"
+                  src= "/images/gallery/class.jpeg"
                   alt="Students learning in a classroom"
                   loading="lazy"
                 />

@@ -45,22 +45,12 @@ const testimonials: Testimonial[] = [
     category: "Parent Video Review",
     description:
       "A parent shares their experience of the school's learning environment, care and overall development of students.",
-    videoUrl: "/videos/review.mp4",
+    videoUrl: "/videos/reviewb.mp4",
     thumbnail: "/images/reviews/parent-review.jpg",
     icon: Quote,
     name: "Parent of a Student",
   },
-  {
-    id: 3,
-    title: "Our Teacher's Perspective",
-    category: "Teacher Video Review",
-    description:
-      "A teacher shares insights about teaching, student development and the school's educational environment.",
-    videoUrl: "",
-    thumbnail: "/images/reviews/teacher-review.jpg",
-    icon: Users,
-    name: "Faculty Member",
-  },
+  
 ];
 
 function getYouTubeId(url: string) {

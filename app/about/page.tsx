@@ -119,21 +119,13 @@ export default function AboutPage() {
                 })}
               </div>
 
-              <Link
-                href="https://ddpsdehradun.in/contact-us/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="about-enquire-button"
-              >
-                Enquire Today
-                <ArrowRight size={20} />
-              </Link>
+              
             </div>
 
             <div className="about-school-image-wrapper">
               <div className="about-school-image">
                 <Image
-                  src="/images/about/about-school.jpg"
+                  src="/images/gallery/sch.jpeg"
                   alt="Students participating in activities at D.D. Public School, Dehradun"
                   fill
                   priority

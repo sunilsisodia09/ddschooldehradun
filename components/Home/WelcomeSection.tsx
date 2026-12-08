@@ -78,7 +78,7 @@ export default function WelcomeSection() {
           <div className="welcome-image-wrapper">
             <div className="welcome-image">
               <Image
-                src="/images/about/welcome-school.jpg"
+                src="/images/gallery/lib.jpeg"
                 alt="Students participating in a school activity at D.D. Public School"
                 fill
                 priority

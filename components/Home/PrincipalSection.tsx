@@ -8,14 +8,14 @@ export default function PrincipalSection() {
       <div className="container principal-grid">
         <div className="principal-image">
           <img
-            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80"
+            src="/images/gallery/sch.jpeg"
             alt="School Principal"
           />
         </div>
 
         <div>
           <SectionHeading
-            eyebrow="A MESSAGE FROM OUR PRINCIPAL"
+            
             title="Learning with Purpose, Growing with Confidence"
           />
 
@@ -23,8 +23,8 @@ export default function PrincipalSection() {
             “{school.principalMessage}”
           </blockquote>
 
-          <strong>{school.principal}</strong>
-          <p className="muted">Principal</p>
+        
+       
         </div>
       </div>
     </section>

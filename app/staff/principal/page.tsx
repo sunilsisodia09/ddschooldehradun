@@ -43,12 +43,12 @@ export default function PrincipalPage() {
           <div className="principal-profile">
             <div className="principal-profile-image">
               <img
-                src="/images/staff/principal.jpg"
+                src="/images/staff/prin.png"
                 alt="Principal of DD School"
               />
               <div className="principal-image-caption">
                 <span>PRINCIPAL</span>
-                <h3>{school.principal}</h3>
+                <h3>MS. VINEETA TOMAR</h3>
                 <p>DD School</p>
               </div>
             </div>
@@ -81,7 +81,7 @@ export default function PrincipalPage() {
               </p>
 
               <div className="principal-profile-signature">
-                <h3>{school.principal}</h3>
+                <h3>MS. VINEETA TOMAR</h3>
                 <span>Principal, DD School</span>
               </div>
             </div>
