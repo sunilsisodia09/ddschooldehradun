@@ -4,13 +4,13 @@ export const navigation = [
     { label: "About School", href: "/about" },
     { label: "Vision & Mission", href: "/about/vision-mission" },
     { label: "Chairman's Message", href: "/about/principal-message" },
-    { label: "Management", href: "/about/management" },
+    // { label: "Management", href: "/about/management" },
 
     { label: "Achievements", href: "/about/achievements" }
   ]},
   { label: "Academics", href: "/academics", children: [
 
-    { label: "Teaching Methodology", href: "/academics/teaching-methodology" },
+    // { label: "Teaching Methodology", href: "/academics/teaching-methodology" },
     { label: "Examination System", href: "/academics/examination-system" },
     { label: "Academic Calendar", href: "/academics/academic-calendar" }
   ]},
