@@ -75,11 +75,11 @@ export default function AboutPreview() {
   return (
     <section className="social-section section">
       <div className="container">
-        <SectionHeading
-          eyebrow="FOLLOW OUR JOURNEY"
-          title="School Moments & Memories"
-          description="Discover activities, achievements and memorable moments from D.D. Public School."
-        />
+       <SectionHeading
+  eyebrow="FOLLOW OUR JOURNEY"
+  title="School Moments & Memories"
+  text="Discover activities, achievements and memorable moments from D.D. Public School."
+/>
 
         <div className="social-grid">
           {/* INSTAGRAM */}
