@@ -17,12 +17,12 @@ export const navigation = [
   { label: "Staff", href: "/staff", children: [
     { label: "Principal", href: "/staff/principal" },
     { label: "Teaching Staff", href: "/staff/teaching-staff" },
-    { label: "Administrative Staff", href: "/staff/administrative-staff" }
+    // { label: "Administrative Staff", href: "/staff/administrative-staff" }
   ]},
   { label: "Facilities", href: "/facilities" },
   { label: "Admission", href: "/admission", children: [
     { label: "Admission Process", href: "/admission/admission-process" },
-    { label: "Fee Structure", href: "/admission/fee-structure" },
+    // { label: "Fee Structure", href: "/admission/fee-structure" },
     { label: "Enquiry Form", href: "/admission/enquiry" }
   ]},
   { label: "Gallery", href: "/gallery" },
