@@ -30,20 +30,11 @@ const achievements = [
     title: "Academic Excellence",
     description:
       "Recognising academic progress, learning achievements and the efforts of students who strive to do their best.",
-    image: "/images/achievements/academic-achievement.jpg",
+    image: "/images/gallery/event.jpeg",
     imageAlt: "D.D. Public School academic achievement",
     category: "ACADEMIC GROWTH",
   },
-  {
-    number: "03",
-    icon: Lightbulb,
-    title: "Creative & Cultural Activities",
-    description:
-      "Encouraging creativity, confidence and talent through cultural programmes, competitions and school activities.",
-    image: "/images/achievements/cultural-achievement.jpg",
-    imageAlt: "D.D. Public School cultural activity",
-    category: "CREATIVITY & TALENT",
-  },
+
 ];
 
 const socialLinks = [
