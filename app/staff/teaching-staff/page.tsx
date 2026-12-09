@@ -6,7 +6,7 @@ const teachers = [
 
   {
   name: "Divya goyal ",
-  designation: " Cordinator ",
+  designation: " Coordinator ",
   subject: "Maths",
   qualification: " Msc Maths, MA English, MA Education + B.Ed.",
   image: "/images/staff/div.jpeg",
@@ -16,6 +16,20 @@ const teachers = [
   designation: " TGT",
   subject: "English",
   qualification: " Postgraduate (M.Com.), B.Ed.",
+  image: "/images/staff/hk.jpeg",
+},
+{
+  name: "Surbhi Singh ",
+  designation: " PRT",
+  subject: "Mother Teacher",
+  qualification: " B.Sc (microbiology )+ M.Sc (microbiology )+ B.Ed .",
+  image: "/images/staff/hk.jpeg",
+},
+{
+  name: "Swati Bhandari ",
+  designation: " PRT",
+  subject: "EVS , Maths , Hindi , GK",
+  qualification: " B.Sc , B.Ed ( M.Sc Botany - pursuing )",
   image: "/images/staff/hk.jpeg",
 },
 {
