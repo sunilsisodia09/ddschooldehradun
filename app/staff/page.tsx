@@ -4,6 +4,13 @@ import "./teaching-staff.css";
 
 const teachers = [
 
+  {
+  name: "Divya goyal ",
+  designation: " Cordinator ",
+  subject: "Maths",
+  qualification: " Msc Maths, MA English, MA Education + B.Ed.",
+  image: "/images/staff/div.jpeg",
+},
 {
   name: "Himani Kandari",
   designation: " TGT",
@@ -65,7 +72,7 @@ const teachers = [
   designation: " PRT",
   subject: "Hindi",
   qualification: "Hindi MA.ShriBhagwatgeeta B.ed",
-  image: "/images/staff/G.jpeg",
+  image: "/images/staff/g.jpeg",
 },
 {
   name: "Subhadra Sen",
