@@ -54,11 +54,11 @@ const teachers = [
   image: "/images/staff/fg.jpeg",
 },
 {
-  name: " Simran Chandel  ",
+  name: " Kalyani Sharma  ",
   designation: " PRT",
-  subject: "Computers",
-  qualification: "Graduation + B.Ed",
-  image: "/images/staff/h.jpeg",
+  subject: "Mother Teacher ( L.K.G)",
+  qualification: "M.A ( Eng. literature) + B.Ed",
+  image: "/images/staff/b.jpeg",
 },
 {
   name: "Deepti Bisht  ",
@@ -68,11 +68,25 @@ const teachers = [
   image: "/images/staff/c.jpeg",
 },
 {
+  name: "Jayati Gopal Rana  ",
+  designation: " PRT",
+  subject: "English, Social Science, E.V.S, GK",
+  qualification: "GM.A. English + B.Ed ",
+  image: "/images/staff/mj.jpeg",
+},
+{
   name: "Neelam Uniyal   ",
   designation: " PRT",
   subject: "Hindi",
   qualification: "Hindi MA.ShriBhagwatgeeta B.ed",
   image: "/images/staff/g.jpeg",
+},
+{
+  name: "Gaurav Jain  ",
+  designation: " TGT",
+  subject: "Computer",
+  qualification: "M.Tech (CSE) Designation",
+  image: "/images/staff/gv.jpeg",
 },
 {
   name: "Subhadra Sen",

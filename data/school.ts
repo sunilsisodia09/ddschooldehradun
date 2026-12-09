@@ -1,5 +1,5 @@
 export const school = {
-  name: "DD Public School",
+  name: "D.D. Public School",
   shortName: "DDPS",
   tagline: "Learn Today. Lead Tomorrow.",
   description: "A caring learning community focused on curiosity, confidence, character and academic excellence.",
