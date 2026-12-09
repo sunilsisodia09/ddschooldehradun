@@ -11,8 +11,8 @@ export const navigation = [
   { label: "Academics", href: "/academics", children: [
 
     // { label: "Teaching Methodology", href: "/academics/teaching-methodology" },
-    { label: "Examination System", href: "/academics/examination-system" },
-    { label: "Academic Calendar", href: "/academics/academic-calendar" }
+    // { label: "Examination System", href: "/academics/examination-system" },
+    // { label: "Academic Calendar", href: "/academics/academic-calendar" }
   ]},
   { label: "Staff", href: "/staff", children: [
     { label: "Principal", href: "/staff/principal" },
@@ -21,9 +21,9 @@ export const navigation = [
   ]},
   { label: "Facilities", href: "/facilities" },
   { label: "Admission", href: "/admission", children: [
-    { label: "Admission Process", href: "/admission/admission-process" },
+    // { label: "Admission Process", href: "/admission/admission-process" },
     // { label: "Fee Structure", href: "/admission/fee-structure" },
-    { label: "Enquiry Form", href: "/admission/enquiry" }
+    // { label: "Enquiry Form", href: "/admission/enquiry" }
   ]},
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" }

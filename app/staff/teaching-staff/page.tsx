@@ -89,12 +89,27 @@ const teachers = [
   image: "/images/staff/cu.jpeg",
 },
 {
+  name: "Simran Chandel ",
+  designation: " PRT",
+  subject: " Computers",
+  qualification: "B.A. + B.Ed + M.A. ",
+  image: "/images/staff/sak.jpeg",
+},
+{
   name: "Swati Bhandari",
   designation: " PRT",
   subject: "EVS , Maths , Hindi",
   qualification: "B.Sc , B.Ed ( M.Sc Botany - pursuing )",
   image: "/images/staff/f.jpeg",
 },
+{
+  name: "Sakshi Yadav",
+  designation: " TGT",
+  subject: "EScience",
+  qualification: "M.Sc(Zoology)+ B.Ed",
+  image: "/images/staff/divya.jpeg",
+},
+
 
 
 

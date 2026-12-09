@@ -14,7 +14,7 @@ export async function GET() {
         success: false,
         posts: [],
         error:
-          "Instagram credentials missing. Check your .env.local file.",
+          "Instagram credentials missing. Please configure .env.local.",
       },
       { status: 503 }
     );
@@ -47,7 +47,7 @@ export async function GET() {
           posts: [],
           error:
             result.error?.message ||
-            "Instagram API request failed. Check token and permissions.",
+            "Instagram API request failed. Check your Meta credentials.",
         },
         { status: 502 }
       );
@@ -98,7 +98,7 @@ export async function GET() {
       {
         success: false,
         posts: [],
-        error: "Unable to connect to Instagram. Please try again.",
+        error: "Unable to connect to Instagram.",
       },
       { status: 500 }
     );

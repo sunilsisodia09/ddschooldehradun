@@ -162,12 +162,7 @@ export default function ContactPage() {
               </p>
             </div>
 
-            <a
-              href="/admission/enquiry"
-              className="contact-button"
-            >
-              Enquire Now →
-            </a>
+          
           </div>
         </div>
       </section>

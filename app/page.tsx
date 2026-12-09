@@ -40,7 +40,7 @@ export default function HomePage() {
 
       {/* NEWS AND EVENTS */}
       <EventsSection />
-  <AboutPreview />
+  {/* <AboutPreview /> */}
       {/* PARENT / STUDENT VIDEO TESTIMONIALS */}
       <Testimonials />
 
