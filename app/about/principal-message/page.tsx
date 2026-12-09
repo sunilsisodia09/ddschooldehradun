@@ -23,44 +23,24 @@ export default function PrincipalMessagePage() {
             <div className="prose-card">
               <span className="eyebrow">MESSAGE FROM THE Chairman</span>
 
-              <h2>Welcome to DD School</h2>
-
+              <h2>Welcome to D.D. School</h2>
+               <h3>  D.D. Public School, Dehradun</h3>
               <p>
-                Education is not just about acquiring knowledge; it is about
-                developing character, confidence, creativity and a lifelong
-                passion for learning.
+              
+It gives me immense pleasure to share my vision for our school through this newsletter.
+
               </p>
 
               <p>
-                At DD School, we believe that every child has unique abilities
-                and unlimited potential. Our aim is to provide a supportive,
-                disciplined and inspiring learning environment where students
-                can discover their strengths and achieve their goals.
+               From its very inception, our institution has been guided by a simple yet powerful belief: quality education should be accessible to every child at an affordable cost. We are committed to creating an environment where academic excellence, character building, and holistic development go hand in hand, ensuring that every student receives the opportunities they deserve to thrive.
               </p>
 
-              <p>
-                We focus on academic excellence, moral values, sports,
-                creativity and overall personality development. Our dedicated
-                teachers work continuously to guide students and encourage
-                them to become responsible, confident and compassionate
-                individuals.
-              </p>
+             
 
-              <p>
-                We also believe that parents and teachers are important
-                partners in a child&apos;s educational journey. Together, we can
-                build a strong foundation for a successful future.
-              </p>
-
-              <p>
-                I warmly welcome all students and parents to be a part of the
-                DD School family. Let us work together towards a brighter
-                future.
-              </p>
 
               <div className="principal-signature">
-                <h3></h3>
-                <p>Chairman, DD School</p>
+                <h3>MR. JITENDRA YADAV</h3>
+                <p>Chairman, D.D. School</p>
               </div>
             </div>
           </div>

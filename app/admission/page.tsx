@@ -112,7 +112,7 @@ Message: ${form.message || "Not provided"}
         <section className="admission-intro container">
           <div className="admission-intro-content">
             <span className="admission-label">WELCOME TO D.D. PUBLIC SCHOOL</span>
-            <h2>Begin Your Child's Learning Journey With Us</h2>
+            <h2>Begin Your Child&apos;s Learning Journey</h2>
             <p>
               We believe that every child deserves a supportive learning
               environment, meaningful opportunities and guidance to grow.
@@ -211,7 +211,7 @@ Message: ${form.message || "Not provided"}
             <p>
               Follow these general steps to begin the admission process.
               Contact the school office for the requirements applicable to
-              your child's class.
+              Don&apos;t miss the opportunity.
             </p>
           </div>
 

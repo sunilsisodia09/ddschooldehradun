@@ -1,6 +1,6 @@
 
+import Image from "next/image";
 import PageHero from "@/components/Common/PageHero";
-import { school } from "@/data/school";
 import "./principal.css";
 
 const responsibilities = [
@@ -42,10 +42,15 @@ export default function PrincipalPage() {
         <div className="container">
           <div className="principal-profile">
             <div className="principal-profile-image">
-              <img
+              <Image
                 src="/images/staff/prin.png"
                 alt="Principal of DD School"
+                width={600}
+                height={750}
+                priority
+                className="principal-photo"
               />
+
               <div className="principal-image-caption">
                 <span>PRINCIPAL</span>
                 <h3>MS. VINEETA TOMAR</h3>
@@ -55,32 +60,63 @@ export default function PrincipalPage() {
 
             <div className="principal-profile-content">
               <span className="principal-profile-label">
-                LEADERSHIP & VISION
+                LEADERSHIP &amp; VISION
               </span>
 
-              <h2>Leading with Knowledge, Values and Inspiration</h2>
+              <h2>
+                Leading with Knowledge, Values and Inspiration
+              </h2>
 
               <p>
-                Welcome to DD School. We believe that education is the
-                foundation of a successful and meaningful life. Our aim is
-                to create an environment where every student feels
-                encouraged to learn, explore and achieve their potential.
+                Education, in its truest sense, is not merely about
+                academic achievement; it is about nurturing happy,
+                confident, and compassionate individuals. My vision
+                for education is to ensure that every child realizes
+                that happiness is their right and that learning
+                should be a joyful journey rather than a source of
+                stress.
               </p>
 
               <p>
-                We focus on academic development, discipline, moral values,
-                creativity and practical learning. Our dedicated teachers
-                work to guide students and help them become confident,
-                responsible and independent individuals.
+                While academic excellence remains important, it is
+                the development of core values, character, and
+                essential life skills that truly empowers a learner
+                to navigate the challenges and opportunities that
+                life presents. Resilience, empathy, critical
+                thinking, adaptability, and integrity are qualities
+                that prepare children not only for examinations but
+                for life itself.
               </p>
 
               <p>
-                We consider parents an important part of the educational
-                journey. Their trust, support and cooperation help us create
-                a stronger learning community.
+                In today&apos;s rapidly changing world, particularly
+                for Generation Alpha, children face unprecedented
+                levels of stress, distractions, and competition. It
+                is therefore imperative that we, as educators,
+                parents, and all stakeholders, work together with a
+                shared sense of purpose to create a supportive
+                environment where children can thrive emotionally,
+                socially, and intellectually.
+              </p>
+
+              <p>
+                Building responsible and productive global citizens
+                requires far more than formal education alone. It
+                demands a collective commitment to safeguarding
+                childhood, fostering well-being, and encouraging
+                every child to discover their unique potential
+                without fear or undue pressure.
+              </p>
+
+              <p>
+                As we continue this journey together, let us strive
+                to create a learning community where every child
+                feels valued, inspired, and empowered to become the
+                very best version of themselves.
               </p>
 
               <div className="principal-profile-signature">
+                <h4>Warm regards,</h4>
                 <h3>MS. VINEETA TOMAR</h3>
                 <span>Principal, DD School</span>
               </div>
@@ -92,7 +128,9 @@ export default function PrincipalPage() {
               <span className="principal-profile-label">
                 OUR LEADERSHIP
               </span>
+
               <h2>Role of the Principal</h2>
+
               <p>
                 Supporting students, teachers and families through
                 responsible educational leadership.
@@ -108,6 +146,7 @@ export default function PrincipalPage() {
                   <div className="principal-responsibility-icon">
                     {item.icon}
                   </div>
+
                   <h3>{item.title}</h3>
                   <p>{item.description}</p>
                 </article>
@@ -117,12 +156,17 @@ export default function PrincipalPage() {
 
           <div className="principal-quote">
             <span>“</span>
-            <h2>Every Child Has the Potential to Shine.</h2>
+
+            <h2>
+              Every Child Has the Potential to Shine.
+            </h2>
+
             <p>
               Our responsibility is to provide the right guidance,
               opportunities and encouragement to help every student
               discover their strengths.
             </p>
+
             <strong>Principal, DD School</strong>
           </div>
         </div>
