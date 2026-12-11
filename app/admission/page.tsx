@@ -2,7 +2,6 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
@@ -14,15 +13,15 @@ import {
   MapPin,
   Phone,
   Mail,
-  MessageCircle,
   Users,
 } from "lucide-react";
 
 import PageHero from "@/components/Common/PageHero";
 import "./admission.css";
 
-// Replace this with your complete deployed Google Apps Script Web App URL.
-const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+// Google Apps Script Web App URL
+const GOOGLE_SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbx9HM0uEBXwsdOfc0qAN3phzzXgrHr7_iu_UQIcabvursCLzC87FKmwNkqL__z00VB_/exec";
 
 const admissionSteps = [
   {
@@ -66,16 +65,17 @@ const documents = [
   "Address proof",
 ];
 
-export default function AdmissionPage() {
-  const [form, setForm] = useState({
-    studentName: "",
-    classApplying: "",
-    parentName: "",
-    phone: "",
-    email: "",
-    message: "",
-  });
+const initialForm = {
+  studentName: "",
+  classApplying: "",
+  parentName: "",
+  phone: "",
+  email: "",
+  message: "",
+};
 
+export default function AdmissionPage() {
+  const [form, setForm] = useState(initialForm);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
@@ -87,27 +87,7 @@ export default function AdmissionPage() {
     setSubmitted(false);
     setError("");
 
-    const enquiryMessage = `
-D.D. Public School - Admission Enquiry
-
-Student Name: ${form.studentName}
-Class Applying For: ${form.classApplying}
-Parent/Guardian Name: ${form.parentName}
-Mobile Number: ${form.phone}
-Email: ${form.email || "Not provided"}
-Message: ${form.message || "Not provided"}
-    `.trim();
-
     try {
-      if (
-        GOOGLE_SCRIPT_URL ===
-        "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
-      ) {
-        throw new Error(
-          "Please add your deployed Google Apps Script Web App URL in the code."
-        );
-      }
-
       const data = new URLSearchParams({
         studentName: form.studentName,
         classApplying: form.classApplying,
@@ -117,35 +97,19 @@ Message: ${form.message || "Not provided"}
         message: form.message,
       });
 
+      // Send enquiry to Google Sheets.
+      // no-cors avoids browser CORS blocking for this simple POST.
       await fetch(GOOGLE_SCRIPT_URL, {
         method: "POST",
         mode: "no-cors",
         body: data,
       });
 
-      // Open WhatsApp with the enquiry details.
-      const whatsappUrl = `https://wa.me/916399719881?text=${encodeURIComponent(
-        enquiryMessage
-      )}`;
-
-      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-
       setSubmitted(true);
-
-      setForm({
-        studentName: "",
-        classApplying: "",
-        parentName: "",
-        phone: "",
-        email: "",
-        message: "",
-      });
+      setForm(initialForm);
     } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Unable to submit enquiry. Please try again."
-      );
+      console.error("Admission form error:", err);
+      setError("Unable to send your enquiry. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -159,7 +123,7 @@ Message: ${form.message || "Not provided"}
       />
 
       <main className="admission-page">
-        {/* Admission introduction */}
+        {/* Admission Introduction */}
         <section className="admission-intro container">
           <div className="admission-intro-content">
             <span className="admission-label">
@@ -205,7 +169,7 @@ Message: ${form.message || "Not provided"}
           </div>
         </section>
 
-        {/* Quick information */}
+        {/* Quick Information */}
         <section className="admission-highlights container">
           <div className="admission-highlight">
             <BookOpen size={28} />
@@ -232,7 +196,7 @@ Message: ${form.message || "Not provided"}
           </div>
         </section>
 
-        {/* Fee PDF */}
+        {/* Fee Structure */}
         <section className="admission-fee-section">
           <div className="container admission-fee-inner">
             <div className="admission-fee-icon">
@@ -263,7 +227,7 @@ Message: ${form.message || "Not provided"}
           </div>
         </section>
 
-        {/* Admission process */}
+        {/* Admission Process */}
         <section className="admission-process-section container">
           <div className="admission-section-heading">
             <span className="admission-label">HOW TO JOIN US</span>
@@ -286,13 +250,16 @@ Message: ${form.message || "Not provided"}
                   <p>{step.description}</p>
                 </div>
 
-                <CheckCircle2 className="admission-step-check" size={23} />
+                <CheckCircle2
+                  className="admission-step-check"
+                  size={23}
+                />
               </div>
             ))}
           </div>
         </section>
 
-        {/* Required documents */}
+        {/* Required Documents */}
         <section className="admission-documents-section">
           <div className="container admission-documents-inner">
             <div className="admission-section-heading">
@@ -316,7 +283,7 @@ Message: ${form.message || "Not provided"}
           </div>
         </section>
 
-        {/* Admission form */}
+        {/* Admission Enquiry Form */}
         <section
           className="admission-form-section container"
           id="admission-form"
@@ -326,9 +293,8 @@ Message: ${form.message || "Not provided"}
             <h2>Admission Enquiry Form</h2>
 
             <p>
-              Fill in the details below. Your enquiry will be submitted to the
-              connected Google Apps Script and WhatsApp will open with your
-              enquiry details.
+              Fill in the details below. Your admission enquiry will be sent
+              to the school&apos;s Google Sheet.
             </p>
 
             <div className="admission-form-contact">
@@ -376,11 +342,14 @@ Message: ${form.message || "Not provided"}
                   required
                 >
                   <option value="">Select class</option>
-                  <option>Nursery</option>
-                  <option>LKG</option>
-                  <option>UKG</option>
+                  <option value="Nursery">Nursery</option>
+                  <option value="LKG">LKG</option>
+                  <option value="UKG">UKG</option>
+
                   {Array.from({ length: 12 }, (_, i) => (
-                    <option key={i}>Class {i + 1}</option>
+                    <option key={i} value={`Class ${i + 1}`}>
+                      Class {i + 1}
+                    </option>
                   ))}
                 </select>
               </label>
@@ -442,33 +411,31 @@ Message: ${form.message || "Not provided"}
               className="admission-submit-btn"
               disabled={submitting}
             >
-              <MessageCircle size={19} />
-              {submitting ? "Submitting..." : "Submit Enquiry on WhatsApp"}
+              {submitting ? "Submitting..." : "Submit Enquiry"}
               <ArrowRight size={18} />
             </button>
 
             {submitted && (
-              <p className="admission-form-success">
-                Your enquiry request has been sent. Please complete the
-                submission by sending the WhatsApp message.
+              <p className="admission-form-success" role="status">
+                Thank you! Your enquiry request has been sent. The school
+                will contact you shortly.
               </p>
             )}
 
             {error && (
-              <p className="admission-form-error">
+              <p className="admission-form-error" role="alert">
                 {error}
               </p>
             )}
 
             <p className="admission-form-note">
-              Your details will be shared with the school when you submit
-              this form. Please also send the WhatsApp message to complete
-              your enquiry.
+              Your submitted details will be used by the school for admission
+              enquiry purposes.
             </p>
           </form>
         </section>
 
-        {/* Contact and map */}
+        {/* Contact and Map */}
         <section className="admission-contact-section">
           <div className="container">
             <div className="admission-section-heading">
@@ -526,13 +493,9 @@ Message: ${form.message || "Not provided"}
                 <p>Our school office is ready to assist you.</p>
               </div>
 
-              <a
-                href="https://wa.me/916399719881"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageCircle size={19} />
-                SUMBIT
+              <a href="tel:01352559361">
+                <Phone size={19} />
+                Call School
               </a>
             </div>
           </div>

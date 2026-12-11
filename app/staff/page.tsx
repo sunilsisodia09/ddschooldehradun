@@ -6,7 +6,7 @@ const teachers = [
 
   {
   name: "Divya goyal ",
-  designation: " Cordinator ",
+  designation: " Coordinator ",
   subject: "Maths",
   qualification: " Msc Maths, MA English, MA Education + B.Ed.",
   image: "/images/staff/div.jpeg",
@@ -17,6 +17,20 @@ const teachers = [
   subject: "English",
   qualification: " Postgraduate (M.Com.), B.Ed.",
   image: "/images/staff/hk.jpeg",
+},
+{
+  name: "Surbhi Singh ",
+  designation: " PRT",
+  subject: "Mother Teacher",
+  qualification: " B.Sc (microbiology )+ M.Sc (microbiology )+ B.Ed .",
+  image: "/images/staff/a.jpeg",
+},
+{
+  name: "Swati Bhandari ",
+  designation: " PRT",
+  subject: "EVS , Maths , Hindi , GK",
+  qualification: " B.Sc , B.Ed ( M.Sc Botany - pursuing )",
+  image: "/images/staff/f.jpeg",
 },
 {
   name: " Arti Thapa",
@@ -54,11 +68,11 @@ const teachers = [
   image: "/images/staff/fg.jpeg",
 },
 {
-  name: " Simran Chandel  ",
+  name: " Kalyani Sharma  ",
   designation: " PRT",
-  subject: "Computers",
-  qualification: "Graduation + B.Ed",
-  image: "/images/staff/h.jpeg",
+  subject: "Mother Teacher ( L.K.G)",
+  qualification: "M.A ( Eng. literature) + B.Ed",
+  image: "/images/staff/b.jpeg",
 },
 {
   name: "Deepti Bisht  ",
@@ -68,11 +82,25 @@ const teachers = [
   image: "/images/staff/c.jpeg",
 },
 {
+  name: "Jayati Gopal Rana  ",
+  designation: " PRT",
+  subject: "English, Social Science, E.V.S, GK",
+  qualification: "GM.A. English + B.Ed ",
+  image: "/images/staff/mj.jpeg",
+},
+{
   name: "Neelam Uniyal   ",
   designation: " PRT",
   subject: "Hindi",
   qualification: "Hindi MA.ShriBhagwatgeeta B.ed",
   image: "/images/staff/g.jpeg",
+},
+{
+  name: "Gaurav Jain  ",
+  designation: " TGT",
+  subject: "Computer",
+  qualification: "M.Tech (CSE) Designation",
+  image: "/images/staff/gv.jpeg",
 },
 {
   name: "Subhadra Sen",
