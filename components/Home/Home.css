@@ -1,1 +1,180 @@
 /* Home section styles are maintained in app/globals.css for shared consistency. */
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  min-height: 680px;
+  height: 85vh;
+  max-height: 850px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #081d36;
+  isolation: isolate;
+}
+
+.hero-background-video {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 29, 54, 0.88) 0%,
+    rgba(8, 29, 54, 0.62) 45%,
+    rgba(8, 29, 54, 0.18) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (max-width: 768px) {
+  .hero-slider {
+    min-height: 600px;
+    height: 75vh;
+  }
+
+  .hero-background-video {
+    object-position: center center;
+  }
+
+  .hero-video-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(8, 29, 54, 0.82),
+      rgba(8, 29, 54, 0.48)
+    );
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slider {
+    min-height: 550px;
+    height: 72vh;
+  }
+
+  .hero-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  height: auto;
+  max-height: none;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #081d36;
+  isolation: isolate;
+}
+
+.hero-background-video {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 29, 54, 0.85),
+    rgba(8, 29, 54, 0.48),
+    rgba(8, 29, 54, 0.15)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hero-slider {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    height: auto;
+  }
+
+  .hero-content {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(24px, 5vw, 38px);
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero-slider {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    height: auto;
+  }
+
+  .hero-content {
+    padding: 12px 18px;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 9px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(17px, 5vw, 24px);
+    line-height: 1.2;
+    margin: 8px 0;
+  }
+
+  .hero-content p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+
+  .hero-actions {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+
+  .hero-actions .btn {
+    font-size: 10px;
+    padding: 8px 11px;
+  }
+}

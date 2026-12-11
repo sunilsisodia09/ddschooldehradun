@@ -23,14 +23,14 @@ const teachers = [
   designation: " PRT",
   subject: "Mother Teacher",
   qualification: " B.Sc (microbiology )+ M.Sc (microbiology )+ B.Ed .",
-  image: "/images/staff/hk.jpeg",
+  image: "/images/staff/a.jpeg",
 },
 {
   name: "Swati Bhandari ",
   designation: " PRT",
   subject: "EVS , Maths , Hindi , GK",
   qualification: " B.Sc , B.Ed ( M.Sc Botany - pursuing )",
-  image: "/images/staff/hk.jpeg",
+  image: "/images/staff/f.jpeg",
 },
 {
   name: " Arti Thapa",
