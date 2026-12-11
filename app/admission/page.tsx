@@ -16,11 +16,13 @@ import {
   Mail,
   MessageCircle,
   Users,
-  ClipboardList,
 } from "lucide-react";
 
 import PageHero from "@/components/Common/PageHero";
 import "./admission.css";
+
+// Replace this with your complete deployed Google Apps Script Web App URL.
+const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
 
 const admissionSteps = [
   {
@@ -67,7 +69,6 @@ const documents = [
 export default function AdmissionPage() {
   const [form, setForm] = useState({
     studentName: "",
-    dateOfBirth: "",
     classApplying: "",
     parentName: "",
     phone: "",
@@ -75,29 +76,79 @@ export default function AdmissionPage() {
     message: "",
   });
 
+  const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState("");
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    const message = `
+    setSubmitting(true);
+    setSubmitted(false);
+    setError("");
+
+    const enquiryMessage = `
 D.D. Public School - Admission Enquiry
 
 Student Name: ${form.studentName}
-Date of Birth: ${form.dateOfBirth}
 Class Applying For: ${form.classApplying}
 Parent/Guardian Name: ${form.parentName}
 Mobile Number: ${form.phone}
-Email: ${form.email}
+Email: ${form.email || "Not provided"}
 Message: ${form.message || "Not provided"}
     `.trim();
 
-    const whatsappUrl = `https://wa.me/916399719881?text=${encodeURIComponent(
-      message
-    )}`;
+    try {
+      if (
+        GOOGLE_SCRIPT_URL ===
+        "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
+      ) {
+        throw new Error(
+          "Please add your deployed Google Apps Script Web App URL in the code."
+        );
+      }
 
-    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-    setSubmitted(true);
+      const data = new URLSearchParams({
+        studentName: form.studentName,
+        classApplying: form.classApplying,
+        parentName: form.parentName,
+        phone: form.phone,
+        email: form.email,
+        message: form.message,
+      });
+
+      await fetch(GOOGLE_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: data,
+      });
+
+      // Open WhatsApp with the enquiry details.
+      const whatsappUrl = `https://wa.me/916399719881?text=${encodeURIComponent(
+        enquiryMessage
+      )}`;
+
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+      setSubmitted(true);
+
+      setForm({
+        studentName: "",
+        classApplying: "",
+        parentName: "",
+        phone: "",
+        email: "",
+        message: "",
+      });
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? err.message
+          : "Unable to submit enquiry. Please try again."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -111,8 +162,12 @@ Message: ${form.message || "Not provided"}
         {/* Admission introduction */}
         <section className="admission-intro container">
           <div className="admission-intro-content">
-            <span className="admission-label">WELCOME TO D.D. PUBLIC SCHOOL</span>
+            <span className="admission-label">
+              WELCOME TO D.D. PUBLIC SCHOOL
+            </span>
+
             <h2>Begin Your Child&apos;s Learning Journey</h2>
+
             <p>
               We believe that every child deserves a supportive learning
               environment, meaningful opportunities and guidance to grow.
@@ -124,6 +179,7 @@ Message: ${form.message || "Not provided"}
               <a href="#admission-form" className="admission-primary-btn">
                 Apply for Admission <ArrowRight size={18} />
               </a>
+
               <a href="tel:01352559361" className="admission-outline-btn">
                 <Phone size={17} /> Call School
               </a>
@@ -134,12 +190,15 @@ Message: ${form.message || "Not provided"}
             <div className="admission-intro-card-icon">
               <GraduationCap size={48} />
             </div>
+
             <span>ADMISSIONS OPEN</span>
             <h3>Shape a Brighter Future</h3>
+
             <p>
               Connect with our admission office for the latest information
               about availability, eligibility and the admission process.
             </p>
+
             <a href="#admission-form">
               Enquire Now <ArrowRight size={17} />
             </a>
@@ -183,6 +242,7 @@ Message: ${form.message || "Not provided"}
             <div className="admission-fee-content">
               <span className="admission-label">FEE INFORMATION</span>
               <h2>School Fee Structure</h2>
+
               <p>
                 Download the official fee structure PDF for details about
                 applicable school fees. For confirmation of the latest fees,
@@ -208,10 +268,11 @@ Message: ${form.message || "Not provided"}
           <div className="admission-section-heading">
             <span className="admission-label">HOW TO JOIN US</span>
             <h2>Admission Process</h2>
+
             <p>
               Follow these general steps to begin the admission process.
               Contact the school office for the requirements applicable to
-              Don&apos;t miss the opportunity.
+              your child.
             </p>
           </div>
 
@@ -219,10 +280,12 @@ Message: ${form.message || "Not provided"}
             {admissionSteps.map((step) => (
               <div className="admission-process-item" key={step.number}>
                 <div className="admission-step-number">{step.number}</div>
+
                 <div className="admission-step-content">
                   <h3>{step.title}</h3>
                   <p>{step.description}</p>
                 </div>
+
                 <CheckCircle2 className="admission-step-check" size={23} />
               </div>
             ))}
@@ -235,6 +298,7 @@ Message: ${form.message || "Not provided"}
             <div className="admission-section-heading">
               <span className="admission-label">BE PREPARED</span>
               <h2>Documents Required</h2>
+
               <p>
                 The following documents may be required during admission.
                 Please confirm the final checklist with the school office.
@@ -260,9 +324,11 @@ Message: ${form.message || "Not provided"}
           <div className="admission-form-info">
             <span className="admission-label">TAKE THE FIRST STEP</span>
             <h2>Admission Enquiry Form</h2>
+
             <p>
-              Fill in the details below. Your enquiry will open in WhatsApp
-              so you can send it directly to the school admission contact.
+              Fill in the details below. Your enquiry will be submitted to the
+              connected Google Apps Script and WhatsApp will open with your
+              enquiry details.
             </p>
 
             <div className="admission-form-contact">
@@ -270,10 +336,12 @@ Message: ${form.message || "Not provided"}
                 <Phone size={20} />
                 <span>+91 6399719881</span>
               </div>
+
               <div>
                 <Mail size={20} />
                 <span>ddps.dun@gmail.com</span>
               </div>
+
               <div>
                 <MapPin size={20} />
                 <span>Garhi Cantt, Dehradun, Uttarakhand</span>
@@ -293,18 +361,6 @@ Message: ${form.message || "Not provided"}
                   value={form.studentName}
                   onChange={(e) =>
                     setForm({ ...form, studentName: e.target.value })
-                  }
-                  required
-                />
-              </label>
-
-              <label>
-                Date of Birth *
-                <input
-                  type="date"
-                  value={form.dateOfBirth}
-                  onChange={(e) =>
-                    setForm({ ...form, dateOfBirth: e.target.value })
                   }
                   required
                 />
@@ -381,22 +437,33 @@ Message: ${form.message || "Not provided"}
               </label>
             </div>
 
-            <button type="submit" className="admission-submit-btn">
+            <button
+              type="submit"
+              className="admission-submit-btn"
+              disabled={submitting}
+            >
               <MessageCircle size={19} />
-              Submit Enquiry on WhatsApp
+              {submitting ? "Submitting..." : "Submit Enquiry on WhatsApp"}
               <ArrowRight size={18} />
             </button>
 
             {submitted && (
               <p className="admission-form-success">
-                WhatsApp has been opened. Please send your enquiry message
-                there to complete the submission.
+                Your enquiry request has been sent. Please complete the
+                submission by sending the WhatsApp message.
+              </p>
+            )}
+
+            {error && (
+              <p className="admission-form-error">
+                {error}
               </p>
             )}
 
             <p className="admission-form-note">
-              Your details will be shared with the school only when you send
-              the WhatsApp message.
+              Your details will be shared with the school when you submit
+              this form. Please also send the WhatsApp message to complete
+              your enquiry.
             </p>
           </form>
         </section>
@@ -407,6 +474,7 @@ Message: ${form.message || "Not provided"}
             <div className="admission-section-heading">
               <span className="admission-label">WE ARE HERE TO HELP</span>
               <h2>Contact D.D. Public School</h2>
+
               <p>
                 Visit the school or contact our office for admission-related
                 assistance.
@@ -464,7 +532,7 @@ Message: ${form.message || "Not provided"}
                 rel="noopener noreferrer"
               >
                 <MessageCircle size={19} />
-                WhatsApp Us
+                SUMBIT
               </a>
             </div>
           </div>

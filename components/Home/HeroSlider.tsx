@@ -4,21 +4,21 @@
 import Link from "next/link";
 import { school } from "@/data/school";
 import "./Home.css";
+
 export default function HeroSlider() {
+  const videoId = "YOUTUBE_VIDEO_ID";
+
   return (
     <section className="hero-slider">
-      <video
-        className="hero-background-video"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        poster="/"
-      >
-        <source src="/videos/vid.mp4" type="video/mp4" />
-        Your browser does not support HTML video.
-      </video>
+
+<iframe
+  className="hero-background-video"
+  src="https://www.youtube.com/embed/3ezOx3-oyBU?autoplay=1&mute=1&loop=1&playlist=3ezOx3-oyBU&controls=0&rel=0&playsinline=1&disablekb=1&fs=0&iv_load_policy=3"
+  title="D.D. Public School Background Video"
+  allow="autoplay; encrypted-media"
+  referrerPolicy="strict-origin-when-cross-origin"
+/>
+
 
       <div className="hero-video-overlay" />
 
@@ -36,13 +36,9 @@ export default function HeroSlider() {
         <p>{school.description}</p>
 
         <div className="hero-actions">
-          <Link href="/admission/enquiry" className="btn btn-gold">
-            Start Admission
-          </Link>
+          
 
-          <Link href="/about" className="btn btn-outline">
-            Explore Our School
-          </Link>
+          
         </div>
       </div>
     </section>

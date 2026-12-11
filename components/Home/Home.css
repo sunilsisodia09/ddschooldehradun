@@ -1,86 +1,10 @@
-/* Home section styles are maintained in app/globals.css for shared consistency. */
-
 .hero-slider {
   position: relative;
   width: 100%;
-  min-height: 680px;
-  height: 85vh;
-  max-height: 850px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  background: #081d36;
-  isolation: isolate;
-}
-
-.hero-background-video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center center;
-}
-
-.hero-video-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    90deg,
-    rgba(8, 29, 54, 0.88) 0%,
-    rgba(8, 29, 54, 0.62) 45%,
-    rgba(8, 29, 54, 0.18) 100%
-  );
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  padding-top: 60px;
-  padding-bottom: 60px;
-}
-
-@media (max-width: 768px) {
-  .hero-slider {
-    min-height: 600px;
-    height: 75vh;
-  }
-
-  .hero-background-video {
-    object-position: center center;
-  }
-
-  .hero-video-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(8, 29, 54, 0.82),
-      rgba(8, 29, 54, 0.48)
-    );
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-slider {
-    min-height: 550px;
-    height: 72vh;
-  }
-
-  .hero-content {
-    padding-top: 40px;
-    padding-bottom: 40px;
-  }
-}
-
-.hero-slider {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 7;
   min-height: 0;
   height: auto;
-  max-height: none;
+  max-height: 620px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -114,25 +38,274 @@
   position: relative;
   z-index: 2;
   width: 100%;
-  padding-top: 50px;
-  padding-bottom: 50px;
+  padding-top: 35px;
+  padding-bottom: 35px;
 }
 
 /* Tablet */
 @media (max-width: 768px) {
   .hero-slider {
-    aspect-ratio: 16 / 9;
-    min-height: 0;
-    height: auto;
+    aspect-ratio: 16 / 8;
   }
 
   .hero-content {
-    padding-top: 25px;
-    padding-bottom: 25px;
+    padding-top: 20px;
+    padding-bottom: 20px;
   }
 
   .hero-content h1 {
-    font-size: clamp(24px, 5vw, 38px);
+    font-size: clamp(22px, 5vw, 34px);
+  }
+
+  .hero-content p {
+    font-size: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero-slider {
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero-content {
+    padding: 10px 18px;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 9px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(17px, 5vw, 23px);
+    line-height: 1.2;
+    margin: 7px 0;
+  }
+
+  .hero-content p {
+    font-size: 10px;
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+
+  .hero-actions {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+
+  .hero-actions .btn {
+    font-size: 10px;
+    padding: 7px 10px;
+  }
+}
+.hero-slider {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: 670px;
+  min-height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-background-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72),
+    rgba(0, 0, 0, 0.25)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 400px;
+  }
+
+  .hero-content {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slider {
+    height: 340px;
+  }
+
+  .hero-content {
+    padding: 20px 15px;
+  }
+}.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  background: #081d36;
+}
+
+.hero-background-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.2)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slider {
+    height: 340px;
+  }
+}
+
+/* ================================
+   FULL WIDTH YOUTUBE HERO
+================================ */
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: clamp(340px, 43vw, 620px);
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #081d36;
+  isolation: isolate;
+}
+
+/* YouTube Background Video */
+.hero-background-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw;
+  min-width: 177.78vh;
+  min-height: 100%;
+  border: 0;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Dark Overlay */
+.hero-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 29, 54, 0.78),
+    rgba(8, 29, 54, 0.40),
+    rgba(8, 29, 54, 0.12)
+  );
+  pointer-events: none;
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+.hero-content .eyebrow {
+  display: inline-block;
+  color: #f5c451;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 55px);
+  line-height: 1.12;
+  margin: 15px 0;
+}
+
+.hero-content h1 em {
+  color: #f5c451;
+  font-style: normal;
+}
+
+.hero-content p {
+  max-width: 650px;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 400px;
+  }
+
+  .hero-content {
+    padding: 25px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
   }
 
   .hero-content p {
@@ -143,34 +316,33 @@
 /* Mobile */
 @media (max-width: 480px) {
   .hero-slider {
-    aspect-ratio: 16 / 9;
-    min-height: 0;
-    height: auto;
+    height: 340px;
   }
 
   .hero-content {
-    padding: 12px 18px;
+    padding: 18px 15px;
   }
 
   .hero-content .eyebrow {
     font-size: 9px;
+    letter-spacing: 1px;
   }
 
   .hero-content h1 {
-    font-size: clamp(17px, 5vw, 24px);
+    font-size: 23px;
     line-height: 1.2;
     margin: 8px 0;
   }
 
   .hero-content p {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.4;
     margin-bottom: 10px;
   }
 
   .hero-actions {
-    gap: 7px;
-    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
   }
 
   .hero-actions .btn {
